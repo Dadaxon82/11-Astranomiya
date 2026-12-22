@@ -1,0 +1,31 @@
+from asos import *
+import chizma as z
+W = 206265
+MASHQ = [
+M(11, ["teleskop qismlarini va turlarini farqlaysiz;", "kattalashtirish, nur yig'ish va ajrata olishni hisoblaysiz;", "to'lqin uzunligiga mos kuzatish usulini tanlaysiz."],
+ [Q("@r-rasmda ikki xil teleskopning nur yo'li ko'rsatilgan.", fig=z.teleskop(), cap="Ikki xil optik teleskop", parts=[
+    ("I va II teleskop turini yozing.", 2, "I — refraktor, II — reflektor (Nyuton sistemasi)."), ("1–5 raqamli qismlarni nomlang.", 3, "1 — obyektiv (linza); 2 — okulyar; 3 — botiq asosiy ko'zgu (obyektiv); 4 — okulyar; 5 — yassi yordamchi ko'zgu."), ("Eng yirik teleskoplar nega II turda quriladi? Ikki sabab yozing.", 2, "Katta linza o'z og'irligidan egiladi va nurni ranglarga ajratadi; ko'zguni orqasidan tirab ushlash mumkin, u rang xatosi bermaydi.")]),
+  Q("Nurlanishlarni kuzatish uchun qulay joyni «Yerda» yoki «kosmosda» deb yozing.", 0, "Radioto'lqinlar (21 cm) — Yerda; ko'rinadigan nur — Yerda (kosmosda ham); rentgen — kosmosda; gamma — kosmosda; uzoq ultrabinafsha — kosmosda.",
+    tab=tb(["Nurlanish", "radioto'lqin (21 cm)", "ko'rinadigan nur", "uzoq ultrabinafsha", "rentgen", "gamma"], [["Qayerda?", "", "", "", "", ""]]), tcap="Atmosfera «darchalari»")],
+ [Q("Maktab teleskoplari jadvalini to'ldiring. Ko'z qorachig'i diametrini 6 mm, to'lqin uzunligini 550 nm deb oling.", 0, "; ".join(f"{a}: W = {n(F/f)}, nur {n((D/6)**2)} marta, δ = {n(550e-9/D*1e3*W,2)}″" for a, D, F, f in (("A", 60, 700, 20), ("B", 114, 900, 10), ("D", 200, 1000, 25))) + ".",
+    tab=tb(["Teleskop", "D, mm", "F, mm", "f, mm", "Kattalashtirish W", "Ko'zdan necha marta ko'p nur yig'adi", "δ, ″"], [["A", "60", "700", "20", "", "", ""], ["B", "114", "900", "10", "", "", ""], ["D", "200", "1000", "25", "", "", ""]]), tcap="Uch teleskopni taqqoslash", parts=[
+    ("Xira galaktikani ko'rish uchun qaysi teleskopni tanlaysiz? Nega eng katta W li teleskopni emas?", 3, "D teleskopni: xira jism uchun nur yig'ish (D²) muhim. Katta W tasvirni kattalashtiradi, lekin yorug'roq qilmaydi.")]),
+  Q("Ulug'bek rasadxonasi sekstantida 1° yoyga 70,2 cm to'g'ri kelgan.", parts=[("Yoy radiusini hisoblang.", 2, f"R = 70,2·180/π ≈ {n(70.2*180/pi/100,1)} m."), ("1′ va 5″ ga yoyda qancha uzunlik mos keladi?", 2, f"1′ — {n(702/60,1)} mm; 5″ — {n(702/3600*5,2)} mm.")])],
+ [Q("500 metrli FAST radioteleskopi 21 cm to'lqinda kuzatmoqda.", parts=[("Ajrata olishini yoy sekundida toping va ko'zniki (60″) bilan taqqoslang.", 3, f"δ = 0,21/500·206265 ≈ {n(.21/500*W)}″ — ko'znikidan ham yomonroq."), ("Shu to'lqinda 0,01″ ga erishish uchun interferometr bazasi qancha bo'lishi kerak?", 2, f"B = 0,21·206265/0,01 ≈ {n(.21*W/.01/1000)} km.")]),
+  Q("Do'stingiz 60 mm li teleskop uchun «600 marta kattalashtiradi» degan e'lonni ko'rdi. Unga xarid haqida asosli maslahat yozing.", 4, "Foydali kattalashtirish chegarasi taxminan 2D (mm), ya'ni 120 marta. 600 marta kattalashtirish xira va bulg'angan tasvir beradi. D ga, ko'zgu/linza sifatiga va tayanchning mustahkamligiga qarash kerak.", ext=True)],
+ note="δ qancha kichik bo'lsa, teleskop shuncha mayda tafsilotni ko'rsatadi. D va λ ni bir xil birlikka (metrga) o'tkazing."),
+
+M(12, ["nurlanish egri chizig'idan haroratni topasiz;", "Stefan–Bolsman qonunini taqqoslash uchun qo'llaysiz;", "spektral chiziqlar siljishidan nuriy tezlikni hisoblaysiz."],
+ [Q("@r-rasmda uch yulduzning nurlanish egri chiziqlari berilgan.", fig=z.plank(), cap="Uch yulduz spektrida energiya taqsimoti (balandliklar shartli)", parts=[
+    ("Maksimumga mos to'lqin uzunliklarini o'qib, jadvalni to'ldiring (b = 2,9·10⁻³ m·K)." + tb(["Yulduz", "λ<sub>max</sub>, mkm", "T, K", "Rangi"], [["A", "", "", ""], ["B", "", "", ""], ["D", "", "", ""]]), 0, "A: ≈ 0,72 mkm, ≈ 4000 K, zarg'aldoq-qizil; B: ≈ 0,50 mkm, ≈ 5800 K, sariq; D: ≈ 0,35 mkm, ≈ 8300 K, oq."),
+    ("Qaysi yulduz Quyoshga o'xshaydi?", 1, "B.")]),
+  Q("Spektr turini yozing: tutash, chiziqli (emission) yoki yutilish.", parts=[("Cho'g'langan lampa tolasi — <span class=gap></span>", 0, "tutash"), ("Neon reklama chirog'i — <span class=gap></span>", 0, "chiziqli (emission)"), ("Quyosh nuri — <span class=gap></span>", 0, "yutilish"), ("Yorug' gaz tumanligi — <span class=gap></span>", 0, "chiziqli (emission)")])],
+ [Q("Ikki yulduzning radiusi bir xil, haroratlari 4000 K va 12 000 K.", parts=[("1 m² sirtdan chiqadigan quvvatlar nisbatini toping.", 2, "(12000/4000)⁴ = 81 marta."), ("Issiq yulduzning 1 m² yuzasidan necha MW quvvat chiqadi? (σ = 5,67·10⁻⁸)", 2, f"ε = σT⁴ ≈ {n(5.67e-8*12000**4/1e6)} MW."), ("Sovuq yulduz issig'i bilan bir xil yorqin bo'lishi uchun radiusi necha marta katta bo'lishi kerak?", 2, "R² 81 marta, R esa 9 marta katta.")]),
+  Q("@r-rasmda laboratoriya spektri va ikki yulduz spektri berilgan.", fig=z.spektr(), cap="Spektral chiziqlarning siljishi (bo'rttirilgan)", parts=[
+    ("Qaysi yulduz bizdan uzoqlashmoqda, qaysi biri yaqinlashmoqda? Nimadan bildingiz?", 2, "A uzoqlashmoqda: chiziqlar qizil (uzun to'lqin) tomonga siljigan. B yaqinlashmoqda: chiziqlar binafsha tomonga siljigan."),
+    ("Boshqa bir yulduzda Hα chizig'i 656,30 nm o'rniga 656,52 nm da turibdi. Nuriy tezligini hisoblang (c = 3·10⁵ km/s).", 3, f"v = (0,22/656,30)·3·10⁵ ≈ {n(.22/656.3*3e5)} km/s, uzoqlashmoqda.")])],
+ [Q("Quyosh dog'ining harorati 4300 K, atrofidagi fotosferaniki 5800 K.", parts=[("Dog'ning 1 m² yuzasi fotosferaga nisbatan qancha qism energiya chiqaradi?", 2, f"(4300/5800)⁴ ≈ {n((4300/5800)**4,2)}, ya'ni 30 % ga yaqin."), ("Dog' haqiqatan qorami? Izohlang.", 2, "Yo'q. U ham kuchli nurlanadi, faqat atrofidan uch marta kam yorug'lik chiqargani uchun qora ko'rinadi.")]),
+  Q("Yulduz spektridagi hamma chiziqlar har 4 kunda navbat bilan goh qizil, goh binafsha tomonga siljiydi. Buni qanday tushuntirasiz? Qanday qo'shimcha ma'lumot yig'ish kerak?", 4, "Yulduz ko'rinmas hamroh (yulduz yoki planeta) bilan umumiy massa markazi atrofida 4 kunlik davr bilan aylanadi. Siljish kattaligidan tezlik, egri chiziq shaklidan orbita topiladi; ravshanlik o'zgarishini ham kuzatish kerak.", ext=True)],
+ note="Dopler formulasida λ₀ — laboratoriyadagi, λ — kuzatilgan to'lqin uzunligi. Tezlik musbat chiqsa, yoritgich uzoqlashmoqda.",
+ baho="Bob yakunlandi. Uch teleskop jadvalidagi javoblaringizni sinfdoshingiz bilan solishtiring. Teleskop tanlash haqidagi xulosangizni unga og'zaki asoslab bering."),
+]
