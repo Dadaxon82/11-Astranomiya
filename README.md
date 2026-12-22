@@ -6,7 +6,7 @@ O‘zbekiston umumta’lim maktablarining 11-sinf o‘quvchilari uchun interakti
 
 ## Nima bor
 
-- 7 bob, 40 mavzu. Har mavzuda nazariya, interaktiv 3D model, bosqichma-bosqich tajriba va 10 savollik test.
+- 7 bob, 40 mavzu. Har mavzuda nazariya, haqiqiy astronomik surat, interaktiv 3D model, bosqichma-bosqich tajriba va 10 savollik test.
 - 40 mashq: javoblarni birligi bilan tekshiradi, yechim va namuna javoblar bor.
 - 7 virtual laboratoriya, masalalar to‘plami, formulalar va glossariy.
 - O‘qituvchi uchun dars rejalari va baholash mezonlari.

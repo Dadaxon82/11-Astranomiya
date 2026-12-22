@@ -6,7 +6,7 @@ def bolimlar(n):
     a, r, g = n["avto"]
     return [
         ("tuzilma", "Tuzilishi", f"<p>Darslikda {n['mavzu']} ta mavzu bor. Tartibi, paragraflari va bet raqamlari kitobga mos. Har bir mavzu ikki sahifadan iborat.</p><h3>Mavzu sahifasi</h3>"
-         + ul(["Kirish: savol, maqsadlar, tayanch tushunchalar, formulalar.", "Qisqacha nazariya, 3D model rasmlari, kattalik va birliklar jadvali.", "Bir necha sahnali interaktiv 3D model.", "Reja bandlari: har biri 3D holat bilan 7 qadamda o‘rganiladi.",
+         + ul(["Kirish: savol, maqsadlar, tayanch tushunchalar, formulalar.", "Qisqacha nazariya, haqiqiy surat, 3D model rasmlari, kattalik va birliklar jadvali.", "Bir necha sahnali interaktiv 3D model.", "Reja bandlari: har biri 3D holat bilan 7 qadamda o‘rganiladi.",
                "O‘lchash noaniqligi va sun’iy intellekt bilan ishlash.", "Tipik xatolar, 10 savollik nazorat testi, blits-so‘rov, topshiriqlar.", "Laboratoriya (ayrim mavzularda), adabiyotlar, o‘qituvchi uchun dars rejasi."])
          + "<h3>Mashq sahifasi</h3>" + ul(["Maqsadlar, tayanch tushunchalar, formulalar va namuna yechim.", "Uch bosqich: «Diqqatingizni jamlang!», «Amaliy topshiriq», «Murakkab topshiriq».", "Bir-birini baholash, interaktiv 3D model, hayotiy misol, eslatma va o‘zini baholash."])),
         ("model", "3D modellar", f"<p>Mavzularda {n['sahna']} ta sahna, mashqlarda {n['mavzu']} ta model, {n['lab']} ta virtual laboratoriya bor. Modellar brauzerda fizik formulalar bo‘yicha hisoblanadi, tayyor video emas.</p>"
@@ -22,7 +22,7 @@ def bolimlar(n):
          "<p>Dastur vergul va nuqtani, 10 ning darajasini va teng kuchli birliklarni tushunadi. Sonli javoblarda odatda 2–3 % farqqa ruxsat beriladi.</p>"),
         ("maxfiy", "Maxfiylik", "<p>Darslik shaxsiy ma’lumot so‘ramaydi. Javob va natijalar faqat shu brauzerda saqlanadi, hech qayerga yuborilmaydi. Ularni «Natijalarim» sahifasida o‘chirish mumkin.</p>"),
         ("manba", "Manbalar va litsenziya", ul(["Mamadazimov M. Astronomiya. 11-sinf uchun darslik. Toshkent: Davr nashriyoti, 2018.", "Astronomiya 11. Mashq daftari (shu loyihada tuzilgan).",
-            'Dizayn, tuzilish va dastur asosi: D. J. Meliqo‘ziyev, <a href="https://github.com/Dadaxon82/7-Fizika" target="_blank" rel="noopener">7-Fizika</a> (kod MIT, mazmun CC BY-NC-SA 4.0).', "3D grafika: three.js (MIT). Formulalar: KaTeX (MIT).", f"Haqiqiy suratlar ({n['foto']} ta mavzuda): Wikimedia Commons. Muallif va litsenziya har bir surat ostida yozilgan."])
+            'Dizayn, tuzilish va dastur asosi: D. J. Meliqo‘ziyev, <a href="https://github.com/Dadaxon82/7-Fizika" target="_blank" rel="noopener">7-Fizika</a> (kod MIT, mazmun CC BY-NC-SA 4.0).', "3D grafika: three.js (MIT). Formulalar: KaTeX (MIT).", f"Haqiqiy suratlar ({n['foto']} ta mavzuda): Wikimedia Commons. Ikkitasi rassom chizgan tasvir, bu izohida aytilgan. Muallif va litsenziya har bir surat ostida yozilgan."])
          + "<p>Kitob matni va rasmlari ko‘chirilmagan. Suratlar o‘z litsenziyasida qoladi. Darslik mazmuni CC BY-NC-SA 4.0 litsenziyasi bilan tarqatiladi.</p>"),
         ("cheklov", "Cheklovlar", ul(["Darslik rasmiy tasdiqdan yoki sertifikatlashdan o‘tmagan.", "O‘quvchilar bilan sinfda hali sinab ko‘rilmagan. Qiyinlik darajasi va vaqtlar taxminiy.", "Til faqat o‘zbekcha (lotin). Ruscha va inglizcha tarjima yo‘q.",
             "Tayyor ovozli fayl yo‘q. «Tinglash» tugmasi faqat qurilmada o‘zbekcha ovoz o‘rnatilgan bo‘lsa chiqadi.", "Virtual laboratoriya haqiqiy kuzatuv o‘rnini bosmaydi.", "Quyoshga maxsus filtrsiz hech qachon qaramang."]))]
