@@ -1,0 +1,1760 @@
+[
+ {
+  "n": 1,
+  "title": "Amaliy astronomiya asoslari",
+  "topics": [
+   {
+    "km": 1,
+    "par": "1-§",
+    "title": "Astronomiya nimani o‘rganadi?",
+    "bet": 3,
+    "terms": [
+     [
+      "Astronomiya",
+      "osmon jismlari va ular sistemalarining harakati, tuzilishi, kelib chiqishi va rivojlanishini o‘rganadigan fan"
+     ],
+     [
+      "Geosentrik sistema",
+      "Yerni Olam markazida deb oladigan qarash"
+     ],
+     [
+      "Geliosentrik sistema",
+      "planetalar, jumladan Yer, Quyosh atrofida aylanadi deb oladigan qarash"
+     ],
+     [
+      "Astrofizika",
+      "osmon jismlarining fizik tabiatini, asosan ularning nurlanishi orqali o‘rganadigan bo‘lim"
+     ],
+     [
+      "Zij",
+      "yoritgichlar koordinatalari va harakati jadvallari to‘plami"
+     ]
+    ],
+    "formula": [
+     "\\(C = \\dfrac{360^\\circ}{\\alpha}\\, d\\)",
+     "\\(R = \\dfrac{C}{2\\pi}\\)"
+    ],
+    "out": [
+     "astronomiya nimani o‘rganishini va qaysi fanlar bilan bog‘liqligini misollar bilan tushuntiraman;",
+     "geosentrik va geliosentrik qarashlarning farqini aytaman;",
+     "Eratosfen usuli bilan Yer radiusini hisoblayman."
+    ]
+   },
+   {
+    "km": 2,
+    "par": "2–5-§",
+    "title": "Yoritgichlarning ko‘rinma harakati va osmon sferasi",
+    "bet": 6,
+    "terms": [
+     [
+      "Olam o‘qi",
+      "Yer o‘qiga parallel, osmon go‘yo uning atrofida aylanadigan faraziy o‘q"
+     ],
+     [
+      "Osmon sferasi",
+      "markazi kuzatuvchida bo‘lgan, radiusi ixtiyoriy faraziy sfera"
+     ],
+     [
+      "Zenit",
+      "kuzatuvchi boshi ustidagi nuqta; qarama-qarshisi — nadir"
+     ],
+     [
+      "Osmon ekvatori",
+      "olam o‘qiga tik tekislikdagi katta aylana"
+     ],
+     [
+      "Osmon meridiani",
+      "olam qutblari, zenit va nadirdan o‘tadigan katta aylana"
+     ],
+     [
+      "Ekliptika",
+      "Quyoshning yulduzlar orasidagi yillik ko‘rinma yo‘li"
+     ],
+     [
+      "Yulduz turkumi",
+      "osmon sferasi bo‘lingan 88 sohadan biri"
+     ]
+    ],
+    "formula": [
+     "\\(\\varepsilon = 23^\\circ 26'\\)",
+     "\\(\\omega = \\dfrac{360^\\circ}{24\\ \\text{h}} = 15^\\circ/\\text{h}\\)",
+     "\\(\\omega_\\varphi = 15^\\circ \\sin\\varphi\\ \\text{(soatiga)}\\)"
+    ],
+    "out": [
+     "yulduzlarning sutkalik harakatini Yerning aylanishi bilan tushuntiraman va dalil keltiraman;",
+     "osmon sferasining asosiy nuqta, chiziq va aylanalarini modelda ko‘rsataman;",
+     "ekliptikaning to‘rt asosiy nuqtasini va Quyosh ulardan o‘tadigan sanalarni aytaman."
+    ]
+   },
+   {
+    "km": 3,
+    "par": "6–8-§",
+    "title": "Osmon koordinatalari, yulduz xaritasi va yulduz kattaliklari",
+    "bet": 11,
+    "terms": [
+     [
+      "To‘g‘ri chiqish α",
+      "bahorgi tengkunlik nuqtasidan yoritgich og‘ish aylanasigacha ekvator bo‘ylab yoy, 0h dan 24h gacha"
+     ],
+     [
+      "Og‘ish δ",
+      "osmon ekvatoridan yoritgichgacha burchak, −90° dan +90° gacha"
+     ],
+     [
+      "Soat burchagi t",
+      "meridiandan yoritgich og‘ish aylanasigacha ekvator bo‘ylab yoy; vaqt o‘tishi bilan o‘zgaradi"
+     ],
+     [
+      "Yulduz kattaligi m",
+      "yoritgich ravshanligining nisbiy logarifmik o‘lchovi: m katta bo‘lsa, yulduz xiraroq"
+     ],
+     [
+      "Pogson formulasi",
+      "ravshanliklar nisbatini yulduz kattaliklari farqi bilan bog‘laydigan ifoda"
+     ]
+    ],
+    "formula": [
+     "\\(24^h = 360^\\circ,\\quad 1^h = 15^\\circ,\\quad 1^m = 15'\\)",
+     "\\(\\dfrac{E_1}{E_2} = 2{,}512^{\\,m_2 - m_1}\\)",
+     "\\(\\lg\\dfrac{E_1}{E_2} = 0{,}4\\,(m_2 - m_1)\\)"
+    ],
+    "out": [
+     "yoritgich o‘rnini to‘g‘ri chiqish α va og‘ish δ bilan ifodalayman;",
+     "yulduz xaritasidan koordinatalarni o‘qiyman, soat o‘lchovini gradusga o‘tkazaman;",
+     "ikki yulduz ravshanligini yulduz kattaliklari orqali solishtiraman."
+    ]
+   },
+   {
+    "km": 4,
+    "par": "9–12-§",
+    "title": "Kenglik, osmonning aylanishi va kulminatsiya",
+    "bet": 15,
+    "terms": [
+     [
+      "Kulminatsiya",
+      "yoritgichning osmon meridianidan o‘tishi"
+     ],
+     [
+      "Yuqori kulminatsiya",
+      "zenitga yaqin o‘tish: yoritgich eng baland turadi"
+     ],
+     [
+      "Quyi kulminatsiya",
+      "zenitdan uzoq o‘tish: yoritgich eng past turadi"
+     ],
+     [
+      "Botmaydigan yoritgich",
+      "sutkalik yo‘li gorizont bilan kesishmay, doim ustida bo‘ladigan yoritgich"
+     ],
+     [
+      "Qutb aylanasi",
+      "66°34′ kenglik: undan narida qutb kuni va qutb tuni bo‘ladi"
+     ]
+    ],
+    "formula": [
+     "\\(h_P = \\varphi\\)",
+     "\\(h_{yu} = 90^\\circ - \\varphi + \\delta\\)",
+     "\\(h_q = \\varphi + \\delta - 90^\\circ\\)",
+     "\\(\\varphi = 90^\\circ - h_\\odot + \\delta_\\odot\\)"
+    ],
+    "out": [
+     "olam qutbi balandligi joy kengligiga tengligini asoslayman;",
+     "yoritgichning yuqori va quyi kulminatsiya balandligini hisoblayman;",
+     "yulduz yoki Quyosh balandligidan joy kengligini topaman."
+    ]
+   },
+   {
+    "km": 5,
+    "par": "13–14-§",
+    "title": "Vaqtni o‘lchash asoslari va kalendarlar",
+    "bet": 21,
+    "terms": [
+     [
+      "Yulduz sutkasi",
+      "Yerning yulduzlarga nisbatan bir marta aylanish vaqti: 23h 56m 04s"
+     ],
+     [
+      "Quyosh sutkasi",
+      "Quyoshning ketma-ket ikki yuqori kulminatsiyasi orasidagi vaqt, o‘rtacha 24h"
+     ],
+     [
+      "Dunyo vaqti T₀",
+      "Grinvich meridianining o‘rtacha quyosh vaqti"
+     ],
+     [
+      "Poyas vaqti",
+      "24 poyasdan har birida asosiy meridian vaqti bo‘yicha qabul qilingan vaqt"
+     ],
+     [
+      "Tropik yil",
+      "fasllar almashinish davri: 365,2422 sutka"
+     ],
+     [
+      "Kabisa yili",
+      "366 kunlik yil"
+     ]
+    ],
+    "formula": [
+     "\\(T_\\lambda = T_0 + \\lambda\\)",
+     "\\(\\lambda_1 - \\lambda_2 = T_1 - T_2\\)",
+     "\\(T_p = T_m - \\lambda_m + N^h\\)"
+    ],
+    "out": [
+     "yulduz va Quyosh sutkasi farqini tushuntiraman;",
+     "uzunlama orqali mahalliy va poyas vaqtini hisoblayman;",
+     "yulian va grigorian kalendarlarini tropik yil bilan solishtiraman."
+    ]
+   },
+   {
+    "km": 6,
+    "par": "15–17-§",
+    "title": "Oyning harakati, fazalari va tutilishlar",
+    "bet": 25,
+    "terms": [
+     [
+      "Oy fazasi",
+      "Oyning Yerdan ko‘rinadigan yoritilgan qismi shakli"
+     ],
+     [
+      "Siderik oy",
+      "Oyning yulduzlarga nisbatan aylanish davri: 27,32 sutka"
+     ],
+     [
+      "Sinodik oy",
+      "bir xil fazalar orasidagi vaqt: 29,53 sutka"
+     ],
+     [
+      "Oy tugunlari",
+      "Oy orbitasi ekliptika tekisligini kesadigan ikki nuqta"
+     ],
+     [
+      "Soya va yarimsoya",
+      "nur butunlay yoki qisman to‘silgan sohalar"
+     ],
+     [
+      "Hijriy-qamariy kalendar",
+      "Oy fazalariga asoslangan, yili 354 yoki 355 kunlik taqvim"
+     ]
+    ],
+    "formula": [
+     "\\(\\dfrac{1}{S} = \\dfrac{1}{T} - \\dfrac{1}{T_\\oplus}\\)",
+     "\\(k = \\dfrac{1-\\cos\\psi}{2}\\)",
+     "\\(365\\tfrac{8}{33} = 365{,}24242\\ \\text{sutka}\\)"
+    ],
+    "out": [
+     "Oy fazalarini Quyosh, Yer va Oyning o‘zaro joylashuvi bilan tushuntiraman;",
+     "siderik va sinodik davrlar farqini hisoblayman;",
+     "Quyosh va Oy tutilishi shartlarini aytaman."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "title": "Quyosh sistemasining tuzilishi va osmon jismlarining harakati",
+  "topics": [
+   {
+    "km": 7,
+    "par": "18–21-§",
+    "title": "Quyosh sistemasi: tuzilishi, masshtabi va planetalar vaziyatlari",
+    "bet": 31,
+    "terms": [
+     [
+      "Ichki va tashqi planetalar",
+      "orbitasi Yer orbitasi ichida (Merkuriy, Venera) yoki tashqarisida (Marsdan Neptungacha) yotgan planetalar"
+     ],
+     [
+      "Konfiguratsiya",
+      "planetaning Yerdan qaraganda Quyoshga nisbatan vaziyati"
+     ],
+     [
+      "Elongatsiya",
+      "planeta va Quyosh orasidagi burchak masofa"
+     ],
+     [
+      "Qarama-qarshi turish",
+      "tashqi planeta Quyoshdan 180° narida ko‘rinadigan vaziyat"
+     ],
+     [
+      "Siderik davr",
+      "planetaning yulduzlarga nisbatan Quyoshni bir marta aylanish vaqti"
+     ],
+     [
+      "Sinodik davr",
+      "bir xil konfiguratsiya takrorlanishi orasidagi vaqt"
+     ]
+    ],
+    "formula": [
+     "\\(\\dfrac{1}{S} = \\dfrac{1}{T} - \\dfrac{1}{T_\\oplus}\\ \\text{(ichki)}\\)",
+     "\\(\\dfrac{1}{S} = \\dfrac{1}{T_\\oplus} - \\dfrac{1}{T}\\ \\text{(tashqi)}\\)"
+    ],
+    "out": [
+     "geliosentrik sistema asosida planetalarning sirtmoqsimon harakatini tushuntiraman;",
+     "Quyosh sistemasi a’zolarini va masshtabini sonlar bilan tasvirlayman;",
+     "konfiguratsiyalarni nomlayman, sinodik davrdan siderik davrni hisoblayman."
+    ]
+   },
+   {
+    "km": 8,
+    "par": "22–23-§",
+    "title": "Masofa va o‘lchamlarni aniqlash: parallaks va radiolokatsiya",
+    "bet": 38,
+    "terms": [
+     [
+      "Parallaks",
+      "kuzatuv nuqtasi o‘zgarganda jismning uzoq fon ustida siljishi"
+     ],
+     [
+      "Gorizontal parallaks p₀",
+      "gorizontdagi jismdan Yer radiusi ko‘rinadigan burchak"
+     ],
+     [
+      "Radiolokatsiya",
+      "yuborilgan radiosignalning qaytish vaqtidan masofani topish usuli"
+     ],
+     [
+      "Burchak radiusi ρ",
+      "jism radiusi kuzatuvchiga ko‘rinadigan burchak"
+     ],
+     [
+      "Yoy sekundi",
+      "gradusning 1/3600 qismi; 1 radian = 206 265″"
+     ]
+    ],
+    "formula": [
+     "\\(L = \\dfrac{R_\\oplus}{\\sin p_0} = \\dfrac{206265''}{p_0''}\\,R_\\oplus\\)",
+     "\\(L = \\dfrac{c\\,t}{2}\\)",
+     "\\(r = \\dfrac{\\rho''}{p_0''}\\,R_\\oplus\\)"
+    ],
+    "out": [
+     "sutkalik gorizontal parallaksni chizmada ko‘rsataman va masofani hisoblayman;",
+     "radiolokatsiya usulida masofani topaman;",
+     "burchak radiusi va parallaksdan jismning haqiqiy radiusini hisoblayman."
+    ]
+   },
+   {
+    "km": 9,
+    "par": "24–26-§",
+    "title": "Kepler qonunlari va osmon jismlarining massalari",
+    "bet": 41,
+    "terms": [
+     [
+      "Astronomik birlik (a.b.)",
+      "Yer va Quyosh orasidagi o‘rtacha masofa: 149,6 mln km"
+     ],
+     [
+      "Yorug‘lik yili (yo.y.)",
+      "nurning bir yilda o‘tgan yo‘li: 9,46·10¹² km"
+     ],
+     [
+      "Parsek (pk)",
+      "yillik parallaksi 1″ bo‘lgan masofa: 3,26 yo.y. = 206 265 a.b."
+     ],
+     [
+      "Ellips",
+      "ikki fokusgacha masofalar yig‘indisi o‘zgarmas bo‘lgan yopiq egri chiziq"
+     ],
+     [
+      "Ekssentrisitet e",
+      "ellips cho‘zinchoqligi: aylana uchun 0"
+     ],
+     [
+      "Perigeliy va afeliy",
+      "orbitaning Quyoshga eng yaqin va eng uzoq nuqtalari"
+     ]
+    ],
+    "formula": [
+     "\\(\\dfrac{T_1^2}{T_2^2} = \\dfrac{a_1^3}{a_2^3}\\)",
+     "\\(T^2_{\\text{(yil)}} = a^3_{\\text{(a.b.)}}\\)",
+     "\\(M = \\dfrac{4\\pi^2 a^3}{G\\,T^2}\\)",
+     "\\(M_\\oplus = \\dfrac{g R^2}{G}\\)"
+    ],
+    "out": [
+     "astronomik birlik, yorug‘lik yili va parsekni bir-biriga o‘tkazaman;",
+     "Kepler qonunlarini ellips modelida tushuntiraman;",
+     "yo‘ldosh davri va orbitasidan markaziy jism massasini hisoblayman."
+    ]
+   },
+   {
+    "km": 10,
+    "par": "27-§",
+    "title": "Ikki jism masalasi. Kosmik tezliklar",
+    "bet": 45,
+    "terms": [
+     [
+      "Birinchi kosmik tezlik",
+      "jism sirt yaqinida aylana orbitaga chiqadigan gorizontal tezlik; Yer uchun 7,91 km/s"
+     ],
+     [
+      "Ikkinchi kosmik tezlik",
+      "jism planetani butunlay tark etadigan eng kichik tezlik; Yer uchun 11,2 km/s"
+     ],
+     [
+      "Konus kesimlari",
+      "aylana, ellips, parabola va giperbola"
+     ],
+     [
+      "Markaziy maydon",
+      "kuch doim bir nuqtaga yo‘nalgan va masofa kvadratiga teskari proporsional maydon"
+     ],
+     [
+      "Asimptota",
+      "giperbola cheksizlikda yaqinlashadigan to‘g‘ri chiziq"
+     ]
+    ],
+    "formula": [
+     "\\(v_1 = \\sqrt{\\dfrac{GM}{R+h}}\\)",
+     "\\(v_2 = \\sqrt{\\dfrac{2GM}{R+h}} = \\sqrt2\\,v_1\\)",
+     "\\(T = 2\\pi\\sqrt{\\dfrac{(R+h)^3}{GM}}\\)"
+    ],
+    "out": [
+     "tortishish maydonidagi trayektoriya turlarini boshlang‘ich tezlik bilan bog‘layman;",
+     "birinchi va ikkinchi kosmik tezliklarni istalgan jism uchun hisoblayman;",
+     "markaziy maydon tushunchasini izohlayman."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "title": "Astrofizika va uning tadqiqot metodlari",
+  "topics": [
+   {
+    "km": 11,
+    "par": "28–32-§",
+    "title": "Keng to‘lqinli astronomiya va teleskoplar",
+    "bet": 47,
+    "terms": [
+     [
+      "Elektromagnit to‘lqinlar shkalasi",
+      "gamma nurlardan radioto‘lqinlargacha barcha nurlanish turlari"
+     ],
+     [
+      "Atmosfera «darchalari»",
+      "Yer atmosferasi o‘tkazadigan to‘lqin sohalari: optik va radio"
+     ],
+     [
+      "Refraktor",
+      "obyektivi linza bo‘lgan teleskop"
+     ],
+     [
+      "Reflektor",
+      "obyektivi botiq ko‘zgu bo‘lgan teleskop"
+     ],
+     [
+      "Ajrata olish kuchi",
+      "alohida ko‘rish mumkin bo‘lgan ikki nuqta orasidagi eng kichik burchak"
+     ],
+     [
+      "Interferometr",
+      "bir-biridan uzoq antennalarni birgalikda ishlatadigan qurilma"
+     ],
+     [
+      "Sekstant (Ulug‘bek)",
+      "meridian tekisligidagi ulkan burchak o‘lchagich yoy, radiusi 40,2 m"
+     ]
+    ],
+    "formula": [
+     "\\(\\lambda\\nu = c\\)",
+     "\\(W = \\dfrac{F}{f}\\)",
+     "\\(\\delta = \\dfrac{\\lambda}{D}\\cdot 206265''\\)",
+     "\\(\\dfrac{E_{tel}}{E_{ko'z}} = \\left(\\dfrac{D}{d}\\right)^2\\)"
+    ],
+    "out": [
+     "elektromagnit to‘lqinlar shkalasini va atmosferadan qaysi nurlar o‘tishini tushuntiraman;",
+     "teleskopning kattalashtirishi, ajrata olish kuchi va nur yig‘ishini hisoblayman;",
+     "radioteleskop, interferometr va Ulug‘bek sekstanti ishini izohlayman."
+    ]
+   },
+   {
+    "km": 12,
+    "par": "33-§",
+    "title": "Nurlanish qonunlari va spektral metodlar",
+    "bet": 56,
+    "terms": [
+     [
+      "Spektral analiz",
+      "nur spektri bo‘yicha jismning tarkibi va holatini aniqlash"
+     ],
+     [
+      "Yutilish spektri",
+      "tutash fonda qora chiziqlari bor spektr; yulduzlarniki shunday"
+     ],
+     [
+      "Vin qonuni",
+      "nurlanish maksimumi to‘lqin uzunligi haroratga teskari proporsional"
+     ],
+     [
+      "Stefan–Bolsman qonuni",
+      "1 m² sirt quvvati T⁴ ga proporsional"
+     ],
+     [
+      "Dopler effekti",
+      "manba harakati tufayli to‘lqin uzunligining o‘zgarishi"
+     ],
+     [
+      "Nuriy tezlik",
+      "tezlikning qarash chizig‘i bo‘yicha tashkil etuvchisi"
+     ],
+     [
+      "Zeeman effekti",
+      "magnit maydonda spektral chiziqning bo‘linishi"
+     ]
+    ],
+    "formula": [
+     "\\(\\varepsilon = \\sigma T^4,\\ \\sigma = 5{,}67\\cdot10^{-8}\\ \\mathrm{W/(m^2K^4)}\\)",
+     "\\(\\lambda_{max}T = 2{,}9\\cdot10^{-3}\\ \\mathrm{m\\cdot K}\\)",
+     "\\(v = \\dfrac{\\lambda-\\lambda_0}{\\lambda_0}\\,c\\)"
+    ],
+    "out": [
+     "Vin va Stefan–Bolsman qonunlari bilan harorat va nurlanish quvvatini topaman;",
+     "tutash, chiqarish va yutilish spektrlarini farqlayman;",
+     "Dopler siljishidan nuriy tezlikni hisoblayman, Zeeman effektini izohlayman."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "title": "Quyosh sistemasi jismlarining fizik tabiati",
+  "topics": [
+   {
+    "km": 13,
+    "par": "34–35-§",
+    "title": "Quyosh — eng yaqin yulduz. Fotosfera va dog‘lar",
+    "bet": 59,
+    "terms": [
+     [
+      "Quyosh doimiysi",
+      "Yer orbitasida nurga tik 1 m² yuzaga 1 sekundda tushadigan energiya, ≈ 1,4 kW/m²"
+     ],
+     [
+      "Quyosh yorqinligi",
+      "Quyoshning to‘liq nurlanish quvvati, ≈ 4·10²⁶ W"
+     ],
+     [
+      "Fotosfera",
+      "yorug‘lik bizga keladigan yupqa «sirt» qatlami, T ≈ 6000 K"
+     ],
+     [
+      "Granulatsiya",
+      "qaynoq gaz ko‘tarilishidan hosil bo‘lgan donador tuzilish"
+     ],
+     [
+      "Quyosh dog‘i",
+      "kuchli magnit maydonli, nisbatan sovuq soha"
+     ],
+     [
+      "Volf soni",
+      "dog‘ va dog‘ guruhlari soni bo‘yicha aktivlik ko‘rsatkichi"
+     ]
+    ],
+    "formula": [
+     "\\(L = 4\\pi r^2 E_0\\)",
+     "\\(\\bar\\rho = \\dfrac{3M}{4\\pi R^3}\\)",
+     "\\(W = 10g + f\\)"
+    ],
+    "out": [
+     "Quyoshning o‘lchami, massasi, zichligi va yorqinligini Yer bilan solishtiraman;",
+     "ichki qatlamlar, fotosfera va granulalarni tushuntiraman;",
+     "dog‘lar nega qora ko‘rinishini va 11 yillik siklni izohlayman."
+    ]
+   },
+   {
+    "km": 14,
+    "par": "36–38-§",
+    "title": "Xromosfera va toj. Quyosh energiyasi va aktivligi",
+    "bet": 64,
+    "terms": [
+     [
+      "Xromosfera",
+      "fotosfera ustidagi qizg‘ish qatlam, balandligi 14 000 km gacha"
+     ],
+     [
+      "Protuberanes",
+      "tojga ko‘tarilgan, magnit maydon ushlab turgan nisbatan sovuq plazma"
+     ],
+     [
+      "Xromosfera chaqnashi",
+      "magnit energiyasining bir necha daqiqada ajralishi"
+     ],
+     [
+      "Toj",
+      "Quyosh atmosferasining tashqi, 1–2 mln K li siyrak qatlami"
+     ],
+     [
+      "Proton-proton sikli",
+      "4 ta protondan geliy yadrosi hosil bo‘lish zanjiri"
+     ],
+     [
+      "Massa defekti",
+      "sintezda yo‘qolgan massa: Δm = 4m_p − m_He"
+     ],
+     [
+      "Quyosh shamoli",
+      "tojdan uzluksiz uchadigan zaryadli zarralar oqimi"
+     ]
+    ],
+    "formula": [
+     "\\(E = \\Delta m\\,c^2\\)",
+     "\\(4\\,{}^1H \\rightarrow {}^4He + 2e^+ + 2\\nu + \\gamma\\)",
+     "\\(\\Delta m \\approx 0{,}007\\,m_H\\)"
+    ],
+    "out": [
+     "xromosfera, protuberanes, chaqnash va tojni farqlayman;",
+     "massa defekti orqali sintezda ajralgan energiyani hisoblayman;",
+     "Quyosh shamoli va aktivligining Yerga ta’sirini tushuntiraman."
+    ]
+   },
+   {
+    "km": 15,
+    "par": "39–40-§",
+    "title": "Yer rusumidagi planetalar: Merkuriy, Venera, Yer, Mars",
+    "bet": 71,
+    "terms": [
+     [
+      "Yer rusumidagi planetalar",
+      "Merkuriy, Venera, Yer, Mars — kichik, zich, qattiq sirtli"
+     ],
+     [
+      "Parnik effekti",
+      "atmosfera infraqizil nurni ushlab, sirtni qizdirishi"
+     ],
+     [
+      "Mantiya",
+      "yadro va po‘stloq orasidagi qatlam, qalinligi 2900 km"
+     ],
+     [
+      "Magnitosfera",
+      "planeta magnit maydoni hukmron soha"
+     ],
+     [
+      "Oy dengizlari",
+      "qotgan lava bilan to‘lgan qoramtir tekisliklar"
+     ],
+     [
+      "Krater",
+      "meteorit zarbidan hosil bo‘lgan halqali chuqurlik"
+     ],
+     [
+      "Olimp tog‘i",
+      "Marsdagi eng baland vulqon"
+     ]
+    ],
+    "formula": [
+     "\\(g = \\dfrac{GM}{R^2}\\)",
+     "\\(\\rho = \\dfrac{3M}{4\\pi R^3}\\)",
+     "\\(s = \\dfrac{gt^2}{2}\\)"
+    ],
+    "out": [
+     "to‘rtta tosh planetaning o‘lchami, tortishi va atmosferasini solishtiraman;",
+     "parnik effekti Venerani qanday qizdirganini tushuntiraman;",
+     "Yer qatlamlari, Oy relyefi va Marsdagi suv izlarini tavsiflayman."
+    ]
+   },
+   {
+    "km": 16,
+    "par": "41-§",
+    "title": "Gigant planetalar, yo‘ldoshlar va halqalar. Ekzoplanetalar",
+    "bet": 81,
+    "terms": [
+     [
+      "Gigant planetalar",
+      "Yupiter, Saturn, Uran, Neptun: katta, siyrak, qattiq sirtsiz"
+     ],
+     [
+      "Metall vodorod",
+      "ulkan bosimda elektr o‘tkazadigan suyuq vodorod"
+     ],
+     [
+      "Katta Qizil Dog‘",
+      "Yupiterdagi Yerdan katta uyurma"
+     ],
+     [
+      "Galiley yo‘ldoshlari",
+      "Io, Yevropa, Ganimed, Kallisto"
+     ],
+     [
+      "Halqa",
+      "planeta atrofida aylanadigan son-sanoqsiz muz va tosh bo‘laklar"
+     ],
+     [
+      "Titan",
+      "Saturn yo‘ldoshi, azotli qalin atmosferasi bor"
+     ],
+     [
+      "Ekzoplaneta",
+      "boshqa yulduz atrofida aylanuvchi planeta"
+     ]
+    ],
+    "formula": [
+     "\\(\\dfrac{T^2}{a^3} = \\dfrac{4\\pi^2}{GM}\\)",
+     "\\(E \\sim \\dfrac{1}{r^2}\\)",
+     "\\(\\dfrac{v}{c}=\\dfrac{\\Delta\\lambda}{\\lambda}\\)"
+    ],
+    "out": [
+     "gigant planetalar tuzilishi tosh planetalarnikidan nimasi bilan farq qilishini aytaman;",
+     "yirik yo‘ldoshlar va halqalarni tavsiflayman;",
+     "ekzoplanetalarni topish usulini tushuntiraman."
+    ]
+   },
+   {
+    "km": 17,
+    "par": "42-§",
+    "title": "Asteroidlar va mitti planetalar",
+    "bet": 89,
+    "terms": [
+     [
+      "Titsius–Bode qoidasi",
+      "planetalar orbitasi katta yarim o‘qini beradigan empirik formula"
+     ],
+     [
+      "Asteroid",
+      "Quyosh atrofida aylanadigan toshli yoki metalli kichik jism"
+     ],
+     [
+      "Asteroidlar belbog‘i",
+      "Mars va Yupiter orbitalari orasidagi soha"
+     ],
+     [
+      "Yerga yaqin asteroidlar",
+      "Ikar, Germes, Eros, Adonis kabi orbitasi Yernikiga yaqin keladiganlar"
+     ],
+     [
+      "Koyper belbog‘i",
+      "Neptundan nari 30–50 a.b. dagi muzli jismlar"
+     ],
+     [
+      "Mitti planeta",
+      "sharsimon, Quyosh atrofida aylanuvchi, lekin orbitasini tozalamagan jism"
+     ]
+    ],
+    "formula": [
+     "\\(a = 0{,}4 + 0{,}3\\cdot 2^n\\ \\mathrm{(a.b.)}\\)",
+     "\\(M = \\tfrac{4}{3}\\pi R^3\\rho\\)",
+     "\\(E = \\dfrac{mv^2}{2}\\)"
+    ],
+    "out": [
+     "Titsius–Bode qoidasi bilan masofalarni hisoblab, haqiqiysi bilan solishtiraman;",
+     "asteroidlar belbog‘i va Koyper belbog‘ini farqlayman;",
+     "planeta va mitti planeta ta’riflarini ayta olaman."
+    ]
+   },
+   {
+    "km": 18,
+    "par": "43–44-§",
+    "title": "Kometalar, meteorlar va meteoritlar",
+    "bet": 92,
+    "terms": [
+     [
+      "Kometa yadrosi",
+      "muz, chang va toshdan iborat «iflos qor to‘pi», bir necha km"
+     ],
+     [
+      "Koma",
+      "yadro atrofidagi bug‘langan gaz-chang bulut"
+     ],
+     [
+      "Oort buluti",
+      "Quyoshdan parsekkacha cho‘zilgan kometa yadrolari ombori"
+     ],
+     [
+      "Meteor",
+      "atmosferada zarraning yonib nurlanish hodisasi"
+     ],
+     [
+      "Radiant",
+      "meteor yomg‘iri chiqayotgandek ko‘rinadigan osmon nuqtasi"
+     ],
+     [
+      "Bolid",
+      "juda ravshan, katta meteor"
+     ],
+     [
+      "Meteorit",
+      "Yer sirtigacha yetib kelgan tosh yoki temir"
+     ]
+    ],
+    "formula": [
+     "\\(a = \\dfrac{q+Q}{2}\\)",
+     "\\(T = \\sqrt{a^3}\\)",
+     "\\(E = \\dfrac{mv^2}{2}\\)"
+    ],
+    "out": [
+     "kometa yadrosi, komasi va dumlarini tushuntiraman;",
+     "Galley kometasi davriyligini Kepler qonuni bilan tekshiraman;",
+     "meteor, bolid va meteoritni farqlayman."
+    ]
+   },
+   {
+    "km": 19,
+    "par": "45-§",
+    "title": "Quyosh sistemasining kelib chiqishi",
+    "bet": 99,
+    "terms": [
+     [
+      "Kosmogoniya",
+      "osmon jismlarining kelib chiqishini o‘rganadigan bo‘lim"
+     ],
+     [
+      "Gaz-chang bulut",
+      "yulduz va planetalar shakllanadigan sovuq modda"
+     ],
+     [
+      "Protoplaneta disk",
+      "yosh yulduz atrofidagi aylanuvchi yassi gaz-chang disk"
+     ],
+     [
+      "Impuls momenti",
+      "aylanma harakat miqdori, tashqi moment bo‘lmasa saqlanadi"
+     ],
+     [
+      "Muzlash chegarasi",
+      "suv bug‘i muzga aylanadigan masofa, ≈ 3 a.b."
+     ],
+     [
+      "Planetezimal",
+      "planeta «g‘ishti» — kilometrli jism"
+     ]
+    ],
+    "formula": [
+     "\\(L = mvr = \\mathrm{const}\\)",
+     "\\(\\omega_1 r_1^2 = \\omega_2 r_2^2\\)",
+     "\\(N = N_0\\cdot 2^{-t/T}\\)"
+    ],
+    "out": [
+     "Kant, Laplas, Shmidt va Fesenkov g‘oyalarini solishtiraman;",
+     "aylanayotgan bulut nega disk bo‘lib yassilanishini tushuntiraman;",
+     "tosh va gigant planetalar nega turli joyda paydo bo‘lganini izohlayman."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "title": "Yulduzlar",
+  "topics": [
+   {
+    "km": 20,
+    "par": "46–48-§",
+    "title": "Yulduzlarning masofasi, o‘lchami va harorati",
+    "bet": 102,
+    "terms": [
+     [
+      "Yillik parallaks π",
+      "yulduzdan Yer orbitasi radiusi (1 a.b.) ko‘rinadigan burchak"
+     ],
+     [
+      "Parsek",
+      "yillik parallaksi 1″ bo‘lgan masofa: 3,26 yo.y. = 206 265 a.b."
+     ],
+     [
+      "Spektral parallaks",
+      "masofani ko‘rinma va absolut kattalik farqidan topish"
+     ],
+     [
+      "Yorqinlik L",
+      "yulduzning to‘liq nurlanish quvvati"
+     ],
+     [
+      "Yulduz interferometri",
+      "burchak o‘lchamini o‘lchaydigan bir necha teleskopli qurilma"
+     ],
+     [
+      "Rang ko‘rsatkichi",
+      "turli filtrlardagi yulduz kattaliklari farqi"
+     ],
+     [
+      "Oq mitti",
+      "Yer kattaligidagi, zich, qaynoq yulduz qoldig‘i"
+     ]
+    ],
+    "formula": [
+     "\\(r = \\dfrac{1}{\\pi''}\\ (\\mathrm{pk})\\)",
+     "\\(L = 4\\pi R^2\\sigma T^4\\)",
+     "\\(\\dfrac{R}{R_\\odot} = \\sqrt{\\dfrac{L}{L_\\odot}}\\left(\\dfrac{T_\\odot}{T}\\right)^2\\)",
+     "\\(\\lg r = \\dfrac{m-M}{5}+1\\)"
+    ],
+    "out": [
+     "yillik parallaks orqali masofani parsekda topaman;",
+     "yorqinlik va harorat bo‘yicha yulduz radiusini hisoblayman;",
+     "yulduz rangi bilan harorati bog‘lanishini tushuntiraman."
+    ]
+   },
+   {
+    "km": 21,
+    "par": "49–51-§",
+    "title": "Absolut kattalik, spektral sinflar va diagramma",
+    "bet": 106,
+    "terms": [
+     [
+      "Absolut kattalik M",
+      "yulduz 10 pk ga ko‘chirilganda ega bo‘ladigan ko‘rinma kattalik"
+     ],
+     [
+      "Masofa moduli",
+      "m − M farqi"
+     ],
+     [
+      "Spektral sinf",
+      "spektr chiziqlariga ko‘ra guruh: O, B, A, F, G, K, M"
+     ],
+     [
+      "Fraungofer chiziqlari",
+      "yulduz atmosferasida yutilish chiziqlari"
+     ],
+     [
+      "Gersshprung–Rassell diagrammasi",
+      "yorqinlik va harorat (sinf) bog‘lanishi"
+     ],
+     [
+      "Bosh ketma-ketlik",
+      "yadrosida vodorod yonayotgan yulduzlar yo‘lagi"
+     ],
+     [
+      "Qizil gigant",
+      "sovuq, lekin ulkan va yorqin yulduz"
+     ]
+    ],
+    "formula": [
+     "\\(M = m + 5 - 5\\lg r\\)",
+     "\\(\\lg\\dfrac{L}{L_\\odot} = 0{,}4\\,(M_\\odot - M)\\)",
+     "\\(M_\\odot = +4{,}8\\)"
+    ],
+    "out": [
+     "ko‘rinma va absolut kattalik, masofa orasidagi bog‘lanishni qo‘llayman;",
+     "O–B–A–F–G–K–M sinflarini harorat bilan bog‘layman;",
+     "spektr–yorqinlik diagrammasida yulduz o‘rnini izohlayman."
+    ]
+   },
+   {
+    "km": 22,
+    "par": "52–53-§",
+    "title": "Qo‘shaloq yulduzlar va yulduz massasi",
+    "bet": 111,
+    "terms": [
+     [
+      "Fizik qo‘shaloq",
+      "umumiy massa markazi atrofida aylanadigan ikki yulduz"
+     ],
+     [
+      "Optik qo‘shaloq",
+      "faqat bir yo‘nalishda ko‘ringan, bog‘lanmagan ikki yulduz"
+     ],
+     [
+      "Vizual qo‘shaloq",
+      "teleskopda alohida ko‘rinadigan juftlik"
+     ],
+     [
+      "Tutiluvchi qo‘shaloq",
+      "yulduzlari bir-birini to‘sib, ravshanligi davriy o‘zgaradigan juftlik"
+     ],
+     [
+      "Spektral qo‘shaloq",
+      "Dopler siljishidan bilinadigan juftlik"
+     ],
+     [
+      "Ravshanlik egri chizig‘i",
+      "yulduz ravshanligining vaqtga bog‘lanish grafigi"
+     ],
+     [
+      "Massa–yorqinlik bog‘lanishi",
+      "bosh ketma-ketlikda L ≈ m^3,9 (kitobda)"
+     ]
+    ],
+    "formula": [
+     "\\(m_1+m_2 = \\dfrac{a^3}{T^2}\\)",
+     "\\(\\dfrac{m_1}{m_2} = \\dfrac{a_2}{a_1}\\)",
+     "\\(L \\approx m^{3{,}9}\\)"
+    ],
+    "out": [
+     "vizual, tutiluvchi va spektral qo‘shaloqlarni farqlayman;",
+     "Keplerning uchinchi qonuni bilan massalar yig‘indisini topaman;",
+     "massa–yorqinlik bog‘lanishini qo‘llayman."
+    ]
+   },
+   {
+    "km": 23,
+    "par": "54-§",
+    "title": "O‘zgaruvchan yulduzlar: sefeidlar, yangi va o‘tayangi yulduzlar",
+    "bet": 115,
+    "terms": [
+     [
+      "Fizik o‘zgaruvchan yulduz",
+      "ichki jarayonlar tufayli ravshanligi o‘zgaradigan yulduz"
+     ],
+     [
+      "Sefeid",
+      "davriy kengayib-siqiladigan gigant yulduz, namunasi δ Sefey"
+     ],
+     [
+      "Davr–yorqinlik bog‘lanishi",
+      "davri uzun sefeid yorqinroq"
+     ],
+     [
+      "Eruptiv yulduz",
+      "vaqti-vaqti bilan chaqnaydigan, modda otadigan yulduz"
+     ],
+     [
+      "Yangi yulduz",
+      "qo‘shaloqdagi oq mitti sirtida vodorod portlashi"
+     ],
+     [
+      "O‘tayangi yulduz",
+      "yulduzning halokatli portlashi"
+     ],
+     [
+      "Kollaps",
+      "yadroning o‘z og‘irligi ostida tez siqilishi"
+     ]
+    ],
+    "formula": [
+     "\\(M = -2{,}43(\\lg P - 1) - 4{,}05\\)",
+     "\\(\\lg r = \\dfrac{m-M}{5}+1\\)",
+     "\\(\\dfrac{E_1}{E_2} = 10^{0{,}4(m_2-m_1)}\\)"
+    ],
+    "out": [
+     "pulsatsiyalanuvchi va eruptiv yulduzlarni farqlayman;",
+     "sefeid davridan masofani hisoblayman;",
+     "yangi va o‘tayangi yulduz chaqnashi sababini tushuntiraman."
+    ]
+   },
+   {
+    "km": 24,
+    "par": "55-§",
+    "title": "Yulduzlar evolutsiyasi. Neytron yulduzlar va qora o‘ralar",
+    "bet": 118,
+    "terms": [
+     [
+      "Protoyulduz",
+      "siqilayotgan, hali sintez boshlanmagan bulut yadrosi"
+     ],
+     [
+      "Bosh ketma-ketlik bosqichi",
+      "yadroda vodorod geliyga aylanayotgan barqaror davr"
+     ],
+     [
+      "Planetar tumanlik",
+      "gigant tashlagan gaz qobig‘i"
+     ],
+     [
+      "Neytron yulduz",
+      "radiusi 10–12 km, zichligi atom yadrosinikidek qoldiq"
+     ],
+     [
+      "Pulsar",
+      "aylanib, nurini «mayoq»dek tarqatadigan neytron yulduz"
+     ],
+     [
+      "Qora o‘ra",
+      "ikkinchi kosmik tezligi yorug‘lik tezligidan katta bo‘lgan soha"
+     ],
+     [
+      "Gravitatsion radius",
+      "qora o‘ra chegarasining radiusi, r_g = 2Gm/c²"
+     ]
+    ],
+    "formula": [
+     "\\(r_g = \\dfrac{2GM}{c^2}\\)",
+     "\\(t \\approx 10^{10}\\cdot m^{-2{,}5}\\ \\mathrm{yil}\\)",
+     "\\(\\rho = \\dfrac{3M}{4\\pi R^3}\\)"
+    ],
+    "out": [
+     "yulduz hayoti bosqichlarini massaga bog‘lab aytaman;",
+     "oq mitti, neytron yulduz va qora o‘rani solishtiraman;",
+     "gravitatsion radiusni hisoblayman."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "title": "Koinotning tuzilishi va evolutsiyasi",
+  "topics": [
+   {
+    "km": 25,
+    "par": "56–57-§",
+    "title": "Galaktikamiz va yulduz to‘dalari",
+    "bet": 121,
+    "terms": [
+     [
+      "Somon Yo‘li",
+      "Galaktikamiz diskining osmondagi tasmasi va Galaktikaning nomi"
+     ],
+     [
+      "Galaktika diski",
+      "yulduz, gaz va changning yassi aylanuvchi tizimi"
+     ],
+     [
+      "Galo",
+      "diskni o‘ragan sharsimon siyrak soha"
+     ],
+     [
+      "Spiral yenglar",
+      "yosh yulduz va gaz ko‘p bo‘lgan spiral sohalar"
+     ],
+     [
+      "Galaktik yil",
+      "Quyoshning Galaktika markazi atrofida bir aylanishi, 200–230 mln yil"
+     ],
+     [
+      "Sochma to‘da",
+      "disk tekisligidagi yosh, siyrak yulduzlar guruhi (Hulkar)"
+     ],
+     [
+      "Sharsimon to‘da",
+      "yuz minglab keksa yulduzli zich shar (M13)"
+     ]
+    ],
+    "formula": [
+     "\\(T = \\dfrac{2\\pi r}{v}\\)",
+     "\\(M(r) = \\dfrac{v^2 r}{G}\\)"
+    ],
+    "out": [
+     "Galaktikamiz tuzilishi, o‘lchami va Quyosh o‘rnini tavsiflayman;",
+     "Quyoshning galaktik yilini va ichki massani hisoblayman;",
+     "sharsimon va sochma to‘dalarni solishtiraman."
+    ]
+   },
+   {
+    "km": 26,
+    "par": "58-§",
+    "title": "Diffuz va chang tumanliklar",
+    "bet": 124,
+    "terms": [
+     [
+      "Diffuz tumanlik",
+      "yaqin issiq yulduz nuri ta’sirida nurlanadigan gaz bulut"
+     ],
+     [
+      "Qora (chang) tumanlik",
+      "ortidagi yulduzlar nurini yutadigan bulut"
+     ],
+     [
+      "Emission chiziqlar",
+      "gaz chiqaradigan alohida yorug‘ spektral chiziqlar"
+     ],
+     [
+      "Rekombinatsiya",
+      "elektronning ionga qaytib qo‘shilishi, bunda nur chiqadi"
+     ],
+     [
+      "Fluoressensiya",
+      "ultrabinafsha nurni yutib, ko‘rinadigan nur chiqarish"
+     ],
+     [
+      "Yulduzlararo yutilish",
+      "chang tufayli yulduzlarning xiralashishi va qizarishi"
+     ]
+    ],
+    "formula": [
+     "\\(\\dfrac{E_0}{E} = 10^{0{,}4\\,\\Delta m}\\)",
+     "\\(d = r\\cdot\\theta\\)",
+     "\\(E = h\\nu\\)"
+    ],
+    "out": [
+     "yorug‘ gaz, chang va planetar tumanliklarni farqlayman;",
+     "tumanlik nega nurlanishini tushuntiraman;",
+     "chang yutishini yulduz kattaligi orqali hisoblayman."
+    ]
+   },
+   {
+    "km": 27,
+    "par": "59–60-§",
+    "title": "Tashqi galaktikalar, radiogalaktikalar va kvazarlar",
+    "bet": 126,
+    "terms": [
+     [
+      "Tashqi galaktika",
+      "Galaktikamizdan tashqaridagi yulduzlar tizimi"
+     ],
+     [
+      "Elliptik galaktika (E)",
+      "silliq, spiralsiz, keksa yulduzli"
+     ],
+     [
+      "Spiral galaktika (S, SB)",
+      "diskli, yengli; SB da markaziy «ko‘prik» bor"
+     ],
+     [
+      "Noto‘g‘ri galaktika (Irr)",
+      "aniq shaklsiz, gazga boy (Magellan bulutlari)"
+     ],
+     [
+      "Radiogalaktika",
+      "radioda o‘ta kuchli nurlanuvchi galaktika"
+     ],
+     [
+      "Kvazar",
+      "uzoq galaktikaning o‘ta yorqin faol yadrosi"
+     ],
+     [
+      "Qizilga siljish z",
+      "Δλ/λ nisbat"
+     ]
+    ],
+    "formula": [
+     "\\(z = \\dfrac{\\Delta\\lambda}{\\lambda_0}\\)",
+     "\\(cz = Hr\\)",
+     "\\(\\lg r = 0{,}2(m-M)+1\\)"
+    ],
+    "out": [
+     "Xabbl bo‘yicha E, S, SB, Irr sinflarni ajrataman;",
+     "galaktikagacha masofani sefeid yoki qizilga siljish bilan topaman;",
+     "radiogalaktika va kvazar energiyasi manbayini tushuntiraman."
+    ]
+   },
+   {
+    "km": 28,
+    "par": "61-§",
+    "title": "Koinotning kengayishi. Xabbl qonuni",
+    "bet": 130,
+    "terms": [
+     [
+      "Qizilga siljish",
+      "uzoq galaktika chiziqlarining uzun to‘lqinlar tomon siljishi"
+     ],
+     [
+      "Xabbl qonuni",
+      "uzoqlashish tezligi masofaga proporsional"
+     ],
+     [
+      "Xabbl doimiysi",
+      "H ≈ 70 km/s·Mpk"
+     ],
+     [
+      "Metagalaktika",
+      "Koinotning kuzatish mumkin bo‘lgan qismi"
+     ],
+     [
+      "Katta portlash",
+      "kengayish boshlangan juda zich va qaynoq holat"
+     ],
+     [
+      "Relikt nurlanish",
+      "ilk qaynoq Koinotdan qolgan, T = 2,7 K li radionurlanish"
+     ]
+    ],
+    "formula": [
+     "\\(v = H\\,r\\)",
+     "\\(z = \\dfrac{\\Delta\\lambda}{\\lambda_0}\\approx\\dfrac{v}{c}\\)",
+     "\\(t \\approx \\dfrac{1}{H}\\)"
+    ],
+    "out": [
+     "Xabbl qonunini yozib, masala yechaman;",
+     "kengayishning markazi yo‘qligini model bilan ko‘rsataman;",
+     "Katta portlash foydasiga dalillarni aytaman."
+    ]
+   },
+   {
+    "km": 29,
+    "par": "62-§",
+    "title": "Galaktikalarning Koinotda taqsimlanishi",
+    "bet": 132,
+    "terms": [
+     [
+      "Mahalliy guruh",
+      "Galaktikamiz, Andromeda, M33 va o‘nlab kichik galaktikalar"
+     ],
+     [
+      "Galaktikalar to‘dasi",
+      "yuzlab-minglab galaktikalarning bog‘langan tizimi"
+     ],
+     [
+      "O‘tagalaktika (o‘tato‘da)",
+      "bir necha to‘dadan iborat tuzilma"
+     ],
+     [
+      "Metagalaktika",
+      "Koinotning ko‘rinadigan qismi"
+     ],
+     [
+      "Kosmik to‘r",
+      "to‘dalar ipsimon tutashgan, orasi bo‘shliq bo‘lgan yirik tuzilma"
+     ],
+     [
+      "Kvadrat gradus",
+      "osmon yuzasi birligi, butun osmonda 41 253 ta"
+     ]
+    ],
+    "formula": [
+     "\\(N = n\\cdot 41253\\)",
+     "\\(d = r\\,\\theta\\)",
+     "\\(v = Hr\\)"
+    ],
+    "out": [
+     "Mahalliy guruh, to‘da va o‘tato‘dani pog‘onalar bo‘yicha joylashtiraman;",
+     "bir kvadrat gradusdagi sanash bo‘yicha galaktikalar sonini baholayman;",
+     "yirik masshtabda Koinot bir jinsli ekanini tushuntiraman."
+    ]
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "title": "Kosmonavtika elementlari",
+  "topics": [
+   {
+    "km": 30,
+    "par": "63-§",
+    "title": "Kosmonavtika predmeti va boshqa fanlar bilan aloqasi",
+    "bet": 134,
+    "terms": [
+     [
+      "Kosmonavtika",
+      "kosmik fazoga uchish va uni o‘zlashtirish haqidagi fan va texnika"
+     ],
+     [
+      "Kosmik apparat (KA)",
+      "kosmosda ishlash uchun yaratilgan qurilma"
+     ],
+     [
+      "Sun’iy yo‘ldosh (SY)",
+      "osmon jismi atrofida aylanadigan apparat"
+     ],
+     [
+      "GDL va GIRD",
+      "1920–1930-yillardagi raketa laboratoriyasi va raketa harakatini o‘rganish guruhi"
+     ],
+     [
+      "Planetalararo stansiya",
+      "boshqa planetalarga uchadigan avtomatik apparat"
+     ]
+    ],
+    "formula": [
+     "\\(v_1 = \\sqrt{gR} \\approx 7{,}9\\ \\mathrm{km/s}\\)",
+     "\\(t = \\dfrac{s}{c}\\)"
+    ],
+    "out": [
+     "kosmonavtika nimani o‘rganishini va qaysi fanlarga tayanishini aytaman;",
+     "kosmonavtika tarixidagi asosiy sanalarni tartiblayman;",
+     "sun’iy yo‘ldoshlarning kundalik hayotdagi o‘rnini misollar bilan ko‘rsataman."
+    ]
+   },
+   {
+    "km": 31,
+    "par": "64-§",
+    "title": "Raketa harakati qonunlari",
+    "bet": 138,
+    "terms": [
+     [
+      "Ishchi jism",
+      "raketadan otiladigan yonish mahsulotlari"
+     ],
+     [
+      "Tortish kuchi F",
+      "gaz otilishidan raketaga ta’sir etuvchi kuch, F = qω"
+     ],
+     [
+      "Gaz sarfi q",
+      "1 s da otiladigan massa, kg/s"
+     ],
+     [
+      "Solishtirma impuls",
+      "I = ω/g, sekundda o‘lchanadi"
+     ],
+     [
+      "Reaktiv tezlanish",
+      "faqat tortish kuchi beradigan tezlanish, F/m"
+     ],
+     [
+      "Ideal (xarakteristik) tezlik u",
+      "tashqi kuchlarsiz erishiladigan tezlik"
+     ],
+     [
+      "Siolkovskiy soni z",
+      "boshlang‘ich va oxirgi massa nisbati, z = m₀/m_ox"
+     ]
+    ],
+    "formula": [
+     "\\(F = q\\,\\omega\\)",
+     "\\(I = \\dfrac{\\omega}{g}\\)",
+     "\\(u = \\omega\\ln\\dfrac{m_0}{m_{ox}}\\)",
+     "\\(\\dfrac{m_0}{m_{ox}} = e^{u/\\omega}\\)"
+    ],
+    "out": [
+     "tortish kuchini gaz sarfi va tezligi orqali topaman;",
+     "solishtirma impuls ma’nosini tushuntiraman;",
+     "Siolkovskiy formulasi bilan raketaning ideal tezligini hisoblayman."
+    ]
+   },
+   {
+    "km": 32,
+    "par": "65–66-§",
+    "title": "Raketaning tuzilishi. Uchishda ta’sir etuvchi kuchlar",
+    "bet": 141,
+    "terms": [
+     [
+      "Foydali yuk m_f",
+      "orbitaga chiqariladigan apparat va ekipaj"
+     ],
+     [
+      "Konstruksiya massasi m_k",
+      "bak, dvigatel, boshqarish tizimlari"
+     ],
+     [
+      "Oxirgi massa m_ox",
+      "yoqilg‘isiz massa: m_ox = m_k + m_f"
+     ],
+     [
+      "Konstruktiv xarakteristika s",
+      "s = (m₀ − m_f)/(m_ox − m_f)"
+     ],
+     [
+      "Nisbiy boshlang‘ich massa p",
+      "p = m₀/m_f"
+     ],
+     [
+      "Vaznsizlik",
+      "tayanchga bosim bo‘lmagan erkin harakat holati"
+     ],
+     [
+      "Yuklama",
+      "vaznning og‘irlik kuchiga nisbati, n = N/(mg)"
+     ]
+    ],
+    "formula": [
+     "\\(s = \\dfrac{m_0-m_f}{m_{ox}-m_f}\\)",
+     "\\(u = \\sum\\omega_i\\ln z_i\\)",
+     "\\(N = m(g+a)\\)",
+     "\\(F = G\\dfrac{m_1m_2}{r^2}\\)"
+    ],
+    "out": [
+     "raketa massalarini (m₀, m_ox, m_k, m_f) farqlayman;",
+     "ko‘p bosqichli raketaning afzalligini hisoblab ko‘rsataman;",
+     "vaznsizlik shartini tushuntiraman."
+    ]
+   },
+   {
+    "km": 33,
+    "par": "67-§",
+    "title": "Markaziy tortishish maydonida orbitalar",
+    "bet": 144,
+    "terms": [
+     [
+      "Gravitatsion parametr K",
+      "K = GM; Yer uchun 3,99·10⁵ km³/s²"
+     ],
+     [
+      "Energiya integrali",
+      "tezlik, masofa va katta yarim o‘qni bog‘lovchi tenglama"
+     ],
+     [
+      "Perigey / apogey",
+      "orbitaning Yerga eng yaqin / eng uzoq nuqtasi"
+     ],
+     [
+      "Aylanma tezlik",
+      "aylana orbita uchun √(K/r)"
+     ],
+     [
+      "Parabolik tezlik",
+      "ketib qolish uchun eng kichik tezlik √(2K/r)"
+     ],
+     [
+      "Qoldiq tezlik v∞",
+      "giperbolada cheksizlikda qoladigan tezlik"
+     ]
+    ],
+    "formula": [
+     "\\(v^2 = K\\left(\\dfrac{2}{r}-\\dfrac{1}{a}\\right)\\)",
+     "\\(v_p r_p = v_a r_a\\)",
+     "\\(T = 2\\pi\\sqrt{\\dfrac{a^3}{K}}\\)",
+     "\\(v_\\infty^2 = v_0^2 - v_{erk}^2\\)"
+    ],
+    "out": [
+     "ellips, parabola va giperbolani tezlikka qarab ajrataman;",
+     "energiya integrali bilan ixtiyoriy nuqtadagi tezlikni topaman;",
+     "perigey va apogeydagi tezliklar nisbatini hisoblayman."
+    ]
+   },
+   {
+    "km": 34,
+    "par": "68-§",
+    "title": "Ta’sir sferasi. Trayektoriyani taxminiy hisoblash",
+    "bet": 148,
+    "terms": [
+     [
+      "Chetlantiruvchi tezlanish",
+      "uchinchi jism berayotgan qo‘shimcha tezlanish"
+     ],
+     [
+      "Tayanch (Kepler) orbita",
+      "faqat ikki jism hisobga olingan soddalashtirilgan orbita"
+     ],
+     [
+      "Ta’sir sferasi",
+      "ichida jism planeta atrofida harakatlanadi deb hisoblanadigan soha"
+     ],
+     [
+      "Geosentrik harakat",
+      "Yerga nisbatan harakat"
+     ],
+     [
+      "Geliosentrik harakat",
+      "Quyoshga nisbatan harakat"
+     ],
+     [
+      "Konus kesimlarini tutashtirish",
+      "bo‘laklarni ta’sir sferasi chegarasida ulash usuli"
+     ]
+    ],
+    "formula": [
+     "\\(\\rho = a\\left(\\dfrac{m}{M}\\right)^{2/5}\\)",
+     "\\(g = \\dfrac{K}{r^2}\\)"
+    ],
+    "out": [
+     "ta’sir sferasi nima ekanini tushuntiraman;",
+     "sfera radiusini hisoblayman;",
+     "trayektoriyani bo‘laklarga ajratib hisoblash usulini tavsiflayman."
+    ]
+   },
+   {
+    "km": 35,
+    "par": "69–70-§",
+    "title": "Sun’iy yo‘ldosh orbitasi elementlari va uning o‘zgarishi",
+    "bet": 151,
+    "terms": [
+     [
+      "Og‘malik i",
+      "orbita tekisligi bilan ekvator tekisligi orasidagi burchak"
+     ],
+     [
+      "Ko‘tarilish tuguni",
+      "yo‘ldosh ekvatorni janubdan shimolga kesib o‘tadigan nuqta"
+     ],
+     [
+      "Ω",
+      "bahorgi tengkunlik yo‘nalishidan ko‘tarilish tugunigacha burchak"
+     ],
+     [
+      "Qutbiy yo‘ldosh",
+      "i = 90°, butun Yerni ko‘radi"
+     ],
+     [
+      "Teskari yo‘ldosh",
+      "i > 90°, Yer aylanishiga qarshi harakatlanadi"
+     ],
+     [
+      "Geostatsionar yo‘ldosh",
+      "ekvator ustida, davri 24 soatga (yulduz sutkasiga) teng"
+     ],
+     [
+      "Tormozlanish",
+      "havo qarshiligi tufayli orbita pasayishi"
+     ]
+    ],
+    "formula": [
+     "\\(a = R + \\dfrac{h_p+h_a}{2}\\)",
+     "\\(e = \\dfrac{r_a-r_p}{r_a+r_p}\\)",
+     "\\(F = cS\\dfrac{\\rho v^2}{2}\\)"
+    ],
+    "out": [
+     "orbita elementlarini (i, Ω, h_p, h_a, a, e, T) aytib beraman;",
+     "geostatsionar orbita balandligini hisoblayman;",
+     "atmosfera qarshiligi orbitani qanday o‘zgartirishini tushuntiraman."
+    ]
+   },
+   {
+    "km": 36,
+    "par": "71–72-§",
+    "title": "Orbital manyovrlar. Orbitadan tushirish",
+    "bet": 154,
+    "terms": [
+     [
+      "Orbital manyovr",
+      "orbitani maqsadli o‘zgartirish"
+     ],
+     [
+      "Tezlik impulsi Δv",
+      "dvigatel qisqa vaqtda beradigan tezlik o‘zgarishi"
+     ],
+     [
+      "Joyida burish",
+      "tezlik vektorini orbitaning bir nuqtasida burish"
+     ],
+     [
+      "Cheksizlik orqali burish",
+      "juda uzoq apogeyda, tezlik deyarli nol bo‘lganda burish"
+     ],
+     [
+      "Aerodinamik sifat k",
+      "ko‘tarish kuchining qarshilikka nisbati"
+     ],
+     [
+      "Ballistik tushish",
+      "ko‘tarish kuchisiz (k = 0) tushish, 8–10 g"
+     ]
+    ],
+    "formula": [
+     "\\(\\Delta v = 2v_0\\sin\\dfrac{\\alpha}{2}\\)",
+     "\\(\\Delta v' = 2(\\sqrt2-1)v_0\\)",
+     "\\(k = \\dfrac{F_{ko'tar}}{F_{qarsh}} = \\dfrac{c_y}{c_x}\\)"
+    ],
+    "out": [
+     "orbita tekisligini burish uchun kerakli tezlikni topaman;",
+     "«cheksizlik orqali» burish qachon tejamli ekanini aytaman;",
+     "Yerga tushishning uch bosqichini va yuklamani tushuntiraman."
+    ]
+   },
+   {
+    "km": 37,
+    "par": "73-§",
+    "title": "Kosmik apparatlarni Oyga uchirish",
+    "bet": 158,
+    "terms": [
+     [
+      "Oraliq (kutish) orbita",
+      "Yer atrofidagi ≈ 200 km li dastlabki orbita"
+     ],
+     [
+      "O‘tish trayektoriyasi",
+      "oraliq orbitadan Oy orbitasigacha yarim ellips"
+     ],
+     [
+      "Oldinlash burchagi",
+      "startda Oy uchrashuv nuqtasidan qancha orqada turishi bilan bog‘liq burchak"
+     ],
+     [
+      "Oy ta’sir sferasi",
+      "Oy atrofidagi 66 000 km radiusli soha"
+     ],
+     [
+      "Oyni aylanib qaytish",
+      "dvigatelsiz Oy ortidan o‘tib Yerga qaytadigan yo‘l"
+     ]
+    ],
+    "formula": [
+     "\\(a = \\dfrac{r_1+r_2}{2}\\)",
+     "\\(v_p = \\sqrt{K\\left(\\dfrac{2}{r_1}-\\dfrac{1}{a}\\right)}\\)",
+     "\\(t = \\pi\\sqrt{\\dfrac{a^3}{K}}\\)"
+    ],
+    "out": [
+     "Oyga o‘tish orbitasi parametrlarini hisoblayman;",
+     "Oy ta’sir sferasida nima bo‘lishini tushuntiraman;",
+     "Oy yo‘ldoshi bo‘lish uchun tormozlash kerakligini asoslayman."
+    ]
+   },
+   {
+    "km": 38,
+    "par": "74-§",
+    "title": "Planetalarga uchish. Yer ta’sir sferasida harakat",
+    "bet": 160,
+    "terms": [
+     [
+      "Passiv uchish",
+      "dvigatel o‘chirilgan holda inersiya bilan uchish"
+     ],
+     [
+      "Geliosentrik tezlik V",
+      "Quyoshga nisbatan tezlik"
+     ],
+     [
+      "Geosentrik tezlik v",
+      "Yerga nisbatan tezlik"
+     ],
+     [
+      "Chiqish tezligi v_chiq",
+      "Yer ta’sir sferasi chegarasidagi geosentrik tezlik"
+     ],
+     [
+      "Tashqi / ichki planeta",
+      "Yer orbitasidan tashqarida / ichkarida joylashgan"
+     ],
+     [
+      "Asimptota",
+      "giperbola uzoqda yaqinlashadigan to‘g‘ri chiziq"
+     ]
+    ],
+    "formula": [
+     "\\(V = 29{,}785\\sqrt{\\dfrac{2}{r}-\\dfrac{1}{a}}\\)",
+     "\\(\\vec V_{chiq} = \\vec V_\\oplus + \\vec v_{chiq}\\)",
+     "\\(v_{chiq}^2 = v_0^2 - v_{erk}^2\\)"
+    ],
+    "out": [
+     "uchishning uch bo‘lagini ayta olaman;",
+     "geosentrik va geliosentrik tezlikni bog‘layman;",
+     "chiqish tezligi va start tezligini hisoblayman."
+    ]
+   },
+   {
+    "km": 39,
+    "par": "75-§",
+    "title": "Gomon orbitalari bo‘ylab uchish",
+    "bet": 163,
+    "terms": [
+     [
+      "Gomon orbitasi",
+      "ikki aylanma orbitaga urinuvchi yarim ellips, energiya jihatdan eng tejamli"
+     ],
+     [
+      "Boshlang‘ich konfiguratsiya burchagi ψ",
+      "start paytida Yer va planeta yo‘nalishlari orasidagi burchak"
+     ],
+     [
+      "Start oynasi",
+      "planetalar kerakli joylashgan qisqa davr"
+     ],
+     [
+      "Sinodik davr",
+      "konfiguratsiya takrorlanish davri"
+     ],
+     [
+      "Uchish vaqti t_gom",
+      "ellips davrining yarmi"
+     ]
+    ],
+    "formula": [
+     "\\(a = \\dfrac{1+R}{2}\\)",
+     "\\(V_{chiq} = 42{,}122\\sqrt{\\dfrac{R}{1+R}}\\)",
+     "\\(t = 64{,}57\\sqrt{(1+R)^3}\\ \\mathrm{sutka}\\)",
+     "\\(\\psi = 180^\\circ - \\omega t\\)",
+     "\\(P_{sin} = \\dfrac{P\\cdot P_\\oplus}{|P-P_\\oplus|}\\)"
+    ],
+    "out": [
+     "Gomon ellipsi parametrlarini topaman;",
+     "uchish vaqtini va start tezligini hisoblayman;",
+     "boshlang‘ich burchak va start oynasi takrorlanishini tushuntiraman."
+    ]
+   },
+   {
+    "km": 40,
+    "par": "76-§",
+    "title": "Kosmik apparatning mo‘ljallangan planeta ta’sir sferasida harakati",
+    "bet": 167,
+    "terms": [
+     [
+      "Planetosentrik kirish tezligi",
+      "planetaga nisbatan sferaga kirish tezligi v_kir"
+     ],
+     [
+      "Nishon masofasi b",
+      "kirish tezligi chizig‘idan planeta markazigacha masofa"
+     ],
+     [
+      "Effektiv radius r_ef",
+      "b < r_ef bo‘lsa, apparat planetaga uriladi"
+     ],
+     [
+      "Tormozlash impulsi",
+      "yo‘ldosh bo‘lib qolish uchun tezlikni kamaytirish"
+     ],
+     [
+      "Gravitatsion manyovr",
+      "planeta yonidan o‘tib tezlik va yo‘nalishni o‘zgartirish"
+     ]
+    ],
+    "formula": [
+     "\\(\\vec v_{kir} = \\vec V_{kir} - \\vec V_{pl}\\)",
+     "\\(r_{ef} = \\sqrt{R^2 + \\dfrac{2KR}{v_{kir}^2}}\\)",
+     "\\(v = \\sqrt{\\dfrac{K_{pl}}{R+h}}\\)"
+    ],
+    "out": [
+     "planeta sferasiga kirish tezligini topaman;",
+     "nishon masofasi va effektiv radius ma’nosini tushuntiraman;",
+     "urilish, yo‘ldosh bo‘lish va o‘tib ketish shartlarini aytaman."
+    ]
+   }
+  ]
+ }
+]
