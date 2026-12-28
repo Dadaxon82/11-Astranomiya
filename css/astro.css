@@ -1,0 +1,15 @@
+/* Astronomiya 11: etalon uslublariga qo‘shimchalar */
+.bobk{margin-top:1rem}.bobk h3{margin:0 0 .5rem}.bobk.maxsus{border-style:dashed}
+.mavzu-royxat{list-style:none;margin:0;padding:0}
+.mavzu-royxat li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem 1rem;padding:.6rem 0;border-top:1px solid var(--border,#8884)}
+.mavzu-royxat li>:first-child{flex:1 1 20rem}
+.mavzu-royxat .uch-link{display:flex;flex-wrap:wrap;gap:.5rem}
+.mavzu-royxat .eski{font-size:.86rem}
+.band3d{margin:.7rem 0}.band3d iframe{display:block;width:100%;height:min(70vh,560px);border:0;border-radius:14px;margin-top:.6rem;background:#050a18}
+.jad-nom{font-size:.88rem;opacity:.8;margin-top:.35rem}
+.foto svg{display:block;width:100%;height:auto}
+.doc .tw{overflow-x:auto}
+@media (max-width:640px){.band3d iframe{height:78vh}}
+table.t th,table.t td{overflow-wrap:normal!important;word-break:normal;hyphens:manual}
+table.t td:not(:has(input,textarea)){min-width:4.5rem}
+.mavzu-royxat .eski{text-decoration:underline;text-underline-offset:3px}

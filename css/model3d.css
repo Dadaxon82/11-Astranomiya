@@ -1,0 +1,89 @@
+/* Interaktiv 3D model sahifasi (iframe ichida): «Umumiy fizika» saqlanish-modellari uslubida */
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#050a18;color:#e8ecf4;font:14px/1.45 Inter,system-ui,Arial,sans-serif;overflow:hidden}
+#stage{position:fixed;inset:0}
+#stage canvas{display:block;width:100%;height:100%;outline:none;cursor:grab;touch-action:none}
+#stage canvas:active{cursor:grabbing}
+.top{position:fixed;left:14px;top:12px;display:flex;gap:8px;align-items:flex-start;z-index:5;max-width:calc(100% - 400px)}
+.ibtn{min-width:40px;height:40px;border-radius:10px;border:1px solid #2b3a5c;background:#0d162bcc;color:#e8ecf4;font:600 16px Inter,sans-serif;cursor:pointer;backdrop-filter:blur(6px)}
+.ibtn:hover,.ibtn.on{border-color:#f5c45e;color:#f5c45e}
+#scenes{display:flex;flex-wrap:wrap;gap:6px;padding:6px;border-radius:12px;background:#0b1326cc;border:1px solid #22304d;backdrop-filter:blur(6px)}
+.btn{min-height:34px;padding:0 11px;border-radius:9px;border:1px solid #2b3a5c;background:#111c34;color:#dfe6f3;font:600 12.5px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:#5b6e96}
+.btn.on{border-color:#f5c45e;color:#f5c45e;background:#2a2412;box-shadow:0 0 0 1px #f5c45e55 inset}
+.btn:focus-visible,.ibtn:focus-visible,.go:focus-visible{outline:3px solid #5fe8ff;outline-offset:2px}
+#side{position:fixed;right:12px;top:12px;bottom:12px;width:350px;overflow:auto;padding:16px 16px 20px;border-radius:16px;background:#0a1326e6;border:1px solid #22304d;z-index:6;backdrop-filter:blur(8px);scrollbar-width:thin}
+#side h2{font:700 21px/1.2 'STIX Two Text',Georgia,serif;margin:2px 0 8px;color:#fff}
+.kicker{font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#5fe8ff}
+#side p{margin:.4em 0;color:#c7d0e2;font-size:13.2px}
+.fml{margin:8px 0;padding:8px 10px;border-radius:10px;background:#111c34;border:1px solid #22304d;font:600 14px 'JetBrains Mono',monospace;color:#f5c45e;text-align:center}
+.card{margin-top:12px;padding:12px;border-radius:12px;background:#0d1730;border:1px solid #22304d}
+.card h4{margin:0 0 8px;font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5c45e}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.seg .btn{flex:1 1 auto}
+.lbl{display:flex;justify-content:space-between;font-size:12.5px;color:#aeb9d0;margin-top:8px}
+.lbl b{font:700 12.5px 'JetBrains Mono',monospace;color:#fff}
+input[type=range]{width:100%;accent-color:#f5c45e;min-height:28px}
+.go{width:100%;min-height:42px;margin-top:10px;border-radius:10px;border:1px solid #f5c45e;background:linear-gradient(#3a3014,#241d0b);color:#f8d98a;font:700 14px Inter,sans-serif;cursor:pointer}
+.go:hover{filter:brightness(1.15)}
+.go.sec{border-color:#2b3a5c;background:#111c34;color:#dfe6f3;font-weight:600}
+.row2{display:flex;gap:8px}.row2>*{flex:1}
+.ans{display:flex;gap:6px;margin-top:6px}
+.ans input{flex:1;min-width:0;min-height:40px;border-radius:9px;border:1px solid #2b3a5c;background:#050a18;color:#fff;font:600 14px 'JetBrains Mono',monospace;padding:0 10px}
+.ans .btn{min-height:40px}
+.fb{margin-top:8px;font-size:13px;padding:8px 10px;border-radius:9px;display:none}
+.fb.ok{display:block;background:#0f2e22;border:1px solid #2f8f63;color:#a7f3cf}
+.fb.no{display:block;background:#2e1414;border:1px solid #9f3a3a;color:#fecaca}
+.fb.hint{display:block;background:#1b2440;border:1px solid #3b4d7a;color:#cfd9f2}
+.note{font-size:12px!important;color:#93a1bd!important}
+table.u{width:100%;border-collapse:collapse;font-size:12.5px}
+table.u td{padding:3px 4px;border-bottom:1px solid #1d2944}
+table.u td:last-child{text-align:right;font-family:'JetBrains Mono',monospace;color:#fff}
+details summary{cursor:pointer;font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5c45e}
+#hud{position:absolute;left:14px;bottom:14px;z-index:5;padding:10px 14px;border-radius:12px;background:#0a1326e0;border:1px solid #22304d;font:500 13px Inter,sans-serif;max-width:min(440px,calc(100% - 400px));backdrop-filter:blur(6px)}
+#hud .k{font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#f5c45e;margin-bottom:3px}
+#hud b{font-family:'JetBrains Mono',monospace;color:#5fe8ff}
+#lupa{position:absolute;left:14px;bottom:100px;width:270px;height:180px;border-radius:12px;border:2px solid #f5c45e;z-index:4;pointer-events:none;box-shadow:0 8px 30px #0008}
+#lupa span{position:absolute;left:8px;top:6px;font:700 10px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#f5c45e;background:#050a18cc;padding:2px 6px;border-radius:6px}
+#labels{position:absolute;inset:0;pointer-events:none;z-index:3;overflow:hidden}
+.lb{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font:700 12px 'JetBrains Mono',monospace;padding:2px 7px;border-radius:7px;background:#050a18cc;border:1px solid #2b3a5c}
+#cap{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:7;max-width:min(640px,calc(100% - 420px));padding:10px 16px;border-radius:12px;background:#111c34f2;border:1px solid #f5c45e;color:#fff;font-size:14px;display:none}
+#loader{position:fixed;inset:0;display:grid;place-items:center;z-index:9;background:#050a18;color:#93a1bd;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.16em;transition:opacity .8s}
+@media (max-width:760px){
+  html,body{height:auto;overflow:auto}
+  #stage{position:relative;height:60vh;min-height:330px}
+  .top{position:absolute;max-width:calc(100% - 20px)}
+  #side{position:relative;inset:auto;width:auto;margin:10px;max-height:none;overflow:visible}
+  #hud{max-width:calc(100% - 180px);font-size:11.5px;padding:7px 10px}
+  #lupa{width:150px;height:104px;left:auto;right:10px;top:auto;bottom:12px}
+  #cap{max-width:calc(100% - 20px)}
+}
+/* m3d.js: yorliq chizig‘i obyekt nuqtasida tugaydi */
+.lb.pin::after{content:'';position:absolute;left:calc(50% + var(--x,0px));top:100%;width:1.5px;height:var(--d,14px);background:currentColor;opacity:.85}
+.plot{display:block;width:100%;height:190px;margin-top:4px}
+.bar{display:flex;align-items:center;gap:6px;margin:5px 0;font-size:12px}.bar span{width:96px;color:#aeb9d0}.bar i{flex:1;height:12px;background:#0b1326;border-radius:6px;overflow:hidden}.bar em{display:block;height:100%;border-radius:6px}.bar b{font:700 12px 'JetBrains Mono',monospace;min-width:58px;text-align:right}
+.seg .btn.yes{border-color:#2f8f63;color:#a7f3cf}.seg .btn.no{border-color:#9f3a3a;color:#fecaca}
+/* qadamli namoyish: subtitr, formula va boshqaruv; masala rejimi; 2D muqobil */
+#cap p{margin:0}#cap .show{font:700 17px 'JetBrains Mono',monospace;color:#f8d98a;text-align:center;margin-bottom:5px}
+#cap .tb{display:flex;gap:6px;align-items:center;margin-top:8px}#cap .tb .btn{min-width:44px;min-height:40px}#cap .tb span{margin-left:auto;font:700 12px 'JetBrains Mono',monospace;color:#aeb9d0}
+body.touring #hud{bottom:auto;top:112px}
+#mb{display:none;position:absolute;right:10px;top:10px;z-index:6;gap:6px}#mb .btn{min-height:40px}
+body.mas #side,body.mas #scenes{display:none}body.mas #mb{display:flex}body.mas #stage{position:fixed;inset:0;height:auto;min-height:0}body.mas .top{max-width:60px}
+body.mas #hud{left:10px;right:10px;bottom:10px;max-width:none}body.mas.touring #hud{top:60px;bottom:auto;max-width:min(420px,calc(100% - 20px));right:auto}body.mas #cap{max-width:calc(100% - 20px);width:640px;bottom:10px;font-size:13.5px}
+#flat{position:absolute;left:60px;top:14px;z-index:4;font:600 11px Inter,sans-serif;color:#0b1326;background:#f5c45e;padding:4px 8px;border-radius:8px;pointer-events:none}body:not(.mas) #flat{top:auto;bottom:120px;left:14px}
+.xt{width:100%;border-collapse:collapse;font:600 12.5px 'JetBrains Mono',monospace}.xt td,.xt th{padding:7px 5px;border-bottom:1px solid #1d2944;text-align:right}.xt tr.sel td{background:#2a2412;color:#f5c45e}.xt tbody tr{cursor:pointer}.xt .btn{min-height:28px;padding:0 8px}
+#side textarea,#side select{width:100%;border-radius:9px;border:1px solid #2b3a5c;background:#050a18;color:#fff;font:500 13px Inter,sans-serif;padding:8px 10px;min-height:44px}
+@media (max-width:760px){#cap{position:absolute;bottom:8px;width:calc(100% - 20px);font-size:13px;padding:8px 10px}body.touring #hud{top:150px;max-width:calc(100% - 20px)}body.mas.touring #hud{top:58px}#cap .show{font-size:15px}}
+@media (min-width:761px){body.touring:not(.mas) #cap{left:14px;transform:none;width:calc(100% - 400px);max-width:640px}}
+body.touring:not(.mas) #side{opacity:.5;pointer-events:none}
+@media (max-width:760px){body.touring:not(.mas) #scenes{display:none}body.touring:not(.mas) #hud{top:60px}}
+.tmr{display:none}.tmr.tm-on{display:inline-block;margin:0 0 8px;padding:6px 12px;border-radius:8px;background:#06100b;color:#6ee7a0;font:700 19px "JetBrains Mono",monospace}@media (max-width:760px){.tmr{display:inline-block;margin:0 0 8px;padding:6px 12px;border-radius:8px;background:#06100b;color:#6ee7a0;font:700 20px 'JetBrains Mono',monospace}}
+@media (max-height:500px) and (min-width:761px){body.touring:not(.mas) #scenes,body.touring:not(.mas) #side{display:none}body.touring:not(.mas) #hud{top:12px;left:62px}body.touring:not(.mas) #cap{width:calc(100% - 28px);max-width:none;bottom:8px;padding:7px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}#cap p{flex:1 1 300px}body.touring:not(.mas) #cap .tb{margin:0}#cap .show{margin:0}}
+/* astronomiya: qo‘shimcha oyna (osmonda / teleskopda ko‘rinishi) — sahna tugmalari ostida, chapda */
+#lupa{bottom:auto;top:104px;overflow:hidden;background:#050a18}#lupa[hidden]{display:none}#lupa canvas{display:block;width:100%;height:100%}#lupa span{z-index:1}
+body.touring.lupa-on #hud{top:300px}
+@media (max-width:760px){#lupa{width:168px;height:112px;left:auto;right:10px;top:104px;bottom:auto}body.touring.lupa-on #hud{top:auto;bottom:150px}body.touring:not(.mas) #lupa{top:56px}}
+@media (max-width:760px){body:not(.touring):not(.mas) #lupa{top:auto;bottom:12px;width:150px;height:100px}}
+body.mas #lupa{top:62px;left:10px;right:auto;width:168px;height:112px}body.mas.touring.lupa-on #hud{top:182px;bottom:auto}
+@media (max-width:420px){body.mas #mb{gap:4px;right:8px}body.mas #mb .btn{padding:0 7px;font-size:12px}body.mas .top{left:6px;padding:0}}
+@media (max-width:760px){.top{right:10px}#scenes{flex:1;min-width:0;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}#scenes .btn{flex:none}}

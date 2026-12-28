@@ -4,7 +4,7 @@ import re
 
 APOS = "‘ʻ'`’"  # o‘ / g‘ dagi belgilar (’ faqat o/g dan keyin bo'lsa)
 EXCEPT = {"push", "pull", "touch", "match", "batch", "watch", "fresh", "english", "chip", "cmos", "avalanche", "datasheet", "datasheets", "latch", "matching", "punch", "trench", "manchester", "vishay",
-          "flash", "smash", "cache", "chrome", "chat", "chatgpt", "shift", "fisher", "schottky", "shockley",
+          "flash", "sheet", "jfishburn", "smash", "cache", "chrome", "chat", "chatgpt", "shift", "fisher", "schottky", "shockley",
           "esc", "mosfet", "nanohub", "mashanović", "bench", "search", "switch", "patch", "branch", "each",
           "hash", "bash", "shell", "check", "chart", "child", "tech", "much", "such", "which", "machine", "shared"}
 
@@ -28,12 +28,12 @@ def to_new(text):
 def _conv_text_keep_math(t):
     out, pos = [], 0
     for m in re.finditer(r"\\\(.*?\\\)|\$\$.*?\$\$", t, flags=re.S):
-        out.append(to_new(t[pos:m.start()])); out.append(re.sub(r"\\text\{([^{}]*)\}", lambda k: "\\text{" + to_new(k.group(1)) + "}", m.group(0))); pos = m.end()
+        out.append(to_new(t[pos:m.start()])); out.append(m.group(0)); pos = m.end()
     out.append(to_new(t[pos:]))
     return "".join(out)
 
 
-SKIP_TAGS = {"pre", "code", "script", "style", "svg", "math"}
+SKIP_TAGS = {"pre", "code", "script", "style", "math"}
 VOID = {"br", "img", "input", "meta", "link", "hr", "source", "wbr", "path", "rect", "stop", "circle", "line", "polyline"}
 CONV_ATTRS = ("title", "aria-label", "placeholder", "alt", "content")
 

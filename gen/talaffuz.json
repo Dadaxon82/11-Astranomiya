@@ -1,0 +1,569 @@
+{
+"_izoh": "Ovoz uchun talaffuz lug‘ati: [yozilishi, o‘qilishi]. So‘z chegarasida, katta-kichik harf farqlanadi. «re:» bilan boshlansa — muntazam ifoda. O‘zbekcha qatorlar eski lotin yozuvida (o‘, g‘, sh, ch), ovozdan oldin matn shu yozuvga o‘tkaziladi. Ruscha urg‘u — U+0301 belgisi.",
+"uz": [
+[
+"(D : d)²",
+"katta diametrning kichik diametrga nisbati kvadrati"
+],
+[
+"19:00",
+"kechki soat yetti"
+],
+[
+"1.1-mavzu",
+"birinchi bobning birinchi mavzusi"
+],
+[
+"I chorak",
+"birinchi chorak"
+],
+[
+"II chorak",
+"ikkinchi chorak"
+],
+[
+"III chorak",
+"uchinchi chorak"
+],
+[
+"IV chorak",
+"to‘rtinchi chorak"
+],
+[
+"D.J.",
+"De Je"
+],
+[
+"° ′ ″ belgilari",
+"gradus, minut va sekund belgilari"
+],
+[
+"№",
+"tartib raqami"
+],
+[
+"VLT",
+"Vi El Ti"
+],
+[
+"STEAM",
+"stim"
+],
+[
+"TIMSS",
+"TIMS"
+],
+[
+"II asr",
+"ikkinchi asr"
+],
+[
+"XVII asr",
+"o‘n yettinchi asr"
+],
+[
+"GCSE",
+"Ji Si Es I"
+],
+[
+"1AS0",
+""
+],
+[
+"2e",
+"ikkinchi nashr"
+],
+[
+"±",
+"plyus-minus"
+],
+[
+"+/−",
+"plyus va minus"
+],
+[
+"re:F7-B\\d+-M\\d+-T0?(\\d+)…T0?(\\d+)",
+"te \\1–\\2"
+],
+[
+"re:F7-B\\d+-M\\d+-T0?(\\d+)",
+"te \\1"
+],
+[
+"re:F7-B\\d+-M\\d+-R(\\d+)",
+"\\1-band"
+],
+[
+"3D",
+"uch-de"
+],
+[
+"mln",
+"million"
+],
+[
+"SI",
+"es-i"
+],
+[
+"PISA",
+"piza"
+],
+[
+"UDL",
+"yu-di-el"
+],
+[
+"IGCSE",
+"ay-ji-si-es-i"
+],
+[
+"GUM",
+"gum"
+],
+[
+"BIPM",
+"be-i-pe-em"
+],
+[
+"OECD",
+"o-i-si-di"
+],
+[
+"JCGM",
+"ji-si-ji-em"
+],
+[
+"Cambridge",
+"Keymbrij"
+],
+[
+"Core",
+"kor"
+],
+[
+"WebGL",
+"veb-ji-el"
+],
+[
+"JavaScript",
+"javaskript"
+],
+[
+"Microsoft Edge",
+"Maykrosoft Ej"
+],
+[
+"A4",
+"a-to‘rt"
+],
+[
+"Sang",
+"Seng"
+],
+[
+"Follows",
+"Folous"
+],
+[
+"Tarpey",
+"Tarpi"
+],
+[
+"Hamilton",
+"Hemilton"
+],
+[
+"CC BY-NC-SA",
+"si-si bay-en-si-es-ey"
+],
+[
+"re:\\bs\\.(?=\\s*\\d)",
+"bet"
+],
+[
+"re:kadr/s\\b",
+"kadr sekundiga"
+],
+[
+"re:√\\s*",
+"kvadrat ildiz ostidagi "
+]
+],
+"ru": [
+[
+"(D : d)²",
+"отношение большого диаметра к малому в квадрате"
+],
+[
+"19:00",
+"семь часов вечера"
+],
+[
+"I четверть",
+"первая четверть"
+],
+[
+"II четверть",
+"вторая четверть"
+],
+[
+"III четверть",
+"третья четверть"
+],
+[
+"IV четверть",
+"четвёртая четверть"
+],
+[
+"Д. Ж.",
+"Дэ Жэ"
+],
+[
+"O —",
+"О, это"
+],
+[
+"знаками ° ′ ″",
+"знаками градуса, минуты и секунды"
+],
+[
+"№",
+"номер"
+],
+[
+"VLT",
+"Ви Эл Ти"
+],
+[
+"STEAM",
+"СТИМ"
+],
+[
+"TIMSS",
+"ТИМС"
+],
+[
+"во II веке",
+"во втором веке"
+],
+[
+"Во II веке",
+"Во втором веке"
+],
+[
+"XVII века",
+"семнадцатого века"
+],
+[
+"GCSE Astronomy (1AS0)",
+"джи си эс и, астрономия"
+],
+[
+"Pearson Edexcel",
+"Пирсон Эдексел"
+],
+[
+"OpenStax Astronomy 2e",
+"ОпенСтакс, Астрономия, второе издание"
+],
+[
+"млн",
+"миллионов"
+],
+[
+"+/−",
+"плюс и минус"
+],
+[
+"re:F7-B\\d+-M\\d+-T0?(\\d+)…T0?(\\d+)",
+"тэ \\1–\\2"
+],
+[
+"re:F7-B\\d+-M\\d+-T0?(\\d+)",
+"тэ \\1"
+],
+[
+"re:F7-B\\d+-M\\d+-R(\\d+)",
+"пункт \\1"
+],
+[
+"3D-модель",
+"три-дэ модель"
+],
+[
+"3D-модели",
+"три-дэ модели"
+],
+[
+"3D-моделью",
+"три-дэ моделью"
+],
+[
+"3D-линейке",
+"три-дэ линейке"
+],
+[
+"3D",
+"три-дэ"
+],
+[
+"СИ",
+"эс-и"
+],
+[
+"ИИ",
+"и-и"
+],
+[
+"PISA",
+"пиза"
+],
+[
+"UDL",
+"ю-ди-эл"
+],
+[
+"IGCSE",
+"ай-джи-си-эс-и"
+],
+[
+"Cambridge",
+"Кембридж"
+],
+[
+"Core",
+"кор"
+],
+[
+"WebGL",
+"веб-джи-эл"
+],
+[
+"JavaScript",
+"джаваскрипт"
+],
+[
+"Microsoft Edge",
+"Майкрософт Эдж"
+],
+[
+"A4",
+"а-четыре"
+],
+[
+"Yosh avlod matbaa",
+"Ёш авлод матбаа"
+],
+[
+"re:\\bс\\.\\s*(?=\\d+–)",
+"страницы "
+],
+[
+"re:\\bс\\.\\s*(?=\\d)",
+"страница "
+],
+[
+"на 3-м миллиметровом",
+"на третьем миллиметровом"
+],
+[
+"до 4-го",
+"до четвёртого"
+],
+[
+"грузило",
+"грузи́ло"
+],
+[
+"грузила",
+"грузи́ла"
+],
+[
+"грузилом",
+"грузи́лом"
+],
+[
+"цена деления",
+"цена́ деле́ния"
+],
+[
+"Цена деления",
+"Цена́ деле́ния"
+],
+[
+"мензурка",
+"мензу́рка"
+],
+[
+"мензурке",
+"мензу́рке"
+],
+[
+"мензурки",
+"мензу́рки"
+],
+[
+"мензурку",
+"мензу́рку"
+],
+[
+"погрешность",
+"погре́шность"
+],
+[
+"Погрешность",
+"Погре́шность"
+],
+[
+"параллакс",
+"паралла́кс"
+],
+[
+"параллакса",
+"паралла́кса"
+],
+[
+"re:(кадр\\w*)/с(?!\\w)",
+"\\1 в секунду"
+],
+[
+"re:√\\s*",
+"корень из "
+]
+],
+"en": [
+[
+"(D ÷ d)²",
+"the large diameter divided by the small one, all squared"
+],
+[
+"19:00",
+"seven in the evening"
+],
+[
+"Quarter I",
+"Quarter one"
+],
+[
+"Quarter II",
+"Quarter two"
+],
+[
+"Quarter III",
+"Quarter three"
+],
+[
+"Quarter IV",
+"Quarter four"
+],
+[
+"signs ° ′ ″",
+"signs for degrees, minutes and seconds"
+],
+[
+"Hertzsprung–Russell",
+"Hertzsprung Russell"
+],
+[
+"№",
+"Number"
+],
+[
+"VLT",
+"V L T"
+],
+[
+"STEAM",
+"steam"
+],
+[
+"TIMSS",
+"tims"
+],
+[
+"(1AS0)",
+""
+],
+[
+"GCSE",
+"G C S E"
+],
+[
+"2e",
+"second edition"
+],
+[
+"+/−",
+"plus and minus"
+],
+[
+"re:F7-B\\d+-M\\d+-T0?(\\d+)…T0?(\\d+)",
+"T \\1 to \\2"
+],
+[
+"re:F7-B\\d+-M\\d+-T0?(\\d+)",
+"T \\1"
+],
+[
+"re:F7-B\\d+-M\\d+-R(\\d+)",
+"step \\1"
+],
+[
+"3D",
+"three-D"
+],
+[
+"SI",
+"S I"
+],
+[
+"AI",
+"A I"
+],
+[
+"PISA",
+"Pisa"
+],
+[
+"UDL",
+"U D L"
+],
+[
+"IGCSE",
+"I G C S E"
+],
+[
+"WebGL",
+"Web G L"
+],
+[
+"A4",
+"A four"
+],
+[
+"re:\\bpp\\.\\s*(?=\\d)",
+"pages "
+],
+[
+"re:\\bp\\.\\s*(?=\\d)",
+"page "
+],
+[
+"e.g.",
+"for example"
+],
+[
+"Meliqoziyev",
+"Meli-ko-zi-yev"
+],
+[
+"re:frames/s\\b",
+"frames per second"
+],
+[
+"re:√\\s*",
+"the square root of "
+]
+]
+}

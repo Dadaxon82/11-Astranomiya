@@ -2,7 +2,7 @@
    YAF_ALIF.A(s) — matnni yangi alifboga o'tkazadi (tarjima rejimida eski shaklda qoldiradi).
    YAF_ALIF.toOld(s) — teskari o'tkazish (Google Translate va o'zbekcha ovoz uchun). */
 (() => {
-  const EXC = new Set(['push', 'pull', 'touch', 'match', 'batch', 'watch', 'fresh', 'english', 'chip', 'cmos', 'avalanche', 'datasheet', 'datasheets', 'latch', 'matching', 'punch', 'trench', 'manchester', 'vishay', 'flash', 'cache', 'chrome', 'chat', 'chatgpt', 'shift', 'schottky', 'shockley', 'mosfet', 'nanohub', 'bench', 'search', 'switch', 'patch', 'branch', 'each', 'hash', 'bash', 'shell', 'check', 'chart', 'child', 'tech', 'much', 'such', 'which', 'machine', 'shared']);
+  const EXC = new Set(['push', 'sheet', 'jfishburn', 'pull', 'touch', 'match', 'batch', 'watch', 'fresh', 'english', 'chip', 'cmos', 'avalanche', 'datasheet', 'datasheets', 'latch', 'matching', 'punch', 'trench', 'manchester', 'vishay', 'flash', 'cache', 'chrome', 'chat', 'chatgpt', 'shift', 'schottky', 'shockley', 'mosfet', 'nanohub', 'bench', 'search', 'switch', 'patch', 'branch', 'each', 'hash', 'bash', 'shell', 'check', 'chart', 'child', 'tech', 'much', 'such', 'which', 'machine', 'shared']);
   const toNew = s => String(s).replace(/[A-Za-zÀ-ž‘ʻ'`]+/g, w => {
     if (EXC.has(w.toLowerCase().replace(/[‘ʻ'`]/g, ''))) return w;
     return w.replace(/([oOgG])[‘ʻ'`]/g, (m, c) => ({ o: 'ö', O: 'Ö', g: 'ğ', G: 'Ğ' })[c])
