@@ -206,7 +206,6 @@
       }
       $$('[data-f7-listen]').forEach(btn => {
         const sp = $('span', btn); if (sp) sp.textContent = t(this.state === 'playing' ? 'Pauza' : this.state === 'paused' ? 'Davom etish' : 'Tinglash');
-        btn.setAttribute('aria-label', t(this.state === 'playing' ? 'Pauza' : 'Mavzuni ovozli tinglash'));
         btn.classList.toggle('on', this.state === 'playing');
       });
       if (this.chip) $('span', this.chip).textContent = t('Shu yerdan o‘qish');

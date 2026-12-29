@@ -1,0 +1,16 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
+Copyright (c) 2026 Meliqo‘ziyev D.J.
+
+Darslik mazmuni (matn, savol-javoblar, 3D modellardan olingan rasmlar, HTML sahifalar) shu litsenziya bilan tarqatiladi.
+Siz materialni nusxalashingiz, tarqatishingiz va o‘zgartirishingiz mumkin, agar:
+  * muallifni ko‘rsatsangiz va o‘zgartirish kiritganingizni aytsangiz (BY);
+  * tijorat maqsadida ishlatmasangiz (NC);
+  * o‘zgartirgan variantingizni xuddi shu litsenziya bilan tarqatsangiz (SA).
+
+To‘liq huquqiy matn: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Istisnolar:
+  * img/foto/ dagi suratlar o‘z mualliflariga tegishli. Muallif, manba va litsenziya har bir rasm ostida va gen/foto.json da yozilgan.
+  * Dastur kodi (js/, css/, gen/, tools/) MIT litsenziyasida: LICENSE-CODE.
+  * vendor/ dagi kutubxona va shriftlar o‘z litsenziyalari bilan tarqatiladi.

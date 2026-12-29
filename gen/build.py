@@ -56,10 +56,14 @@ if __name__ == "__main__":
         for t in ("mavzu", "mashq", "masala"):
             ish.append((f"{t}-{d.k}", lambda s, d=d, t=t, i=i: getattr(d, t)(s, L[i], L[i + 2])))
         ish.append((f"model-{d.k}", lambda s, d=d: model(s, d.m.MODEL_CH, f"model-{d.k}")))
+    modullar = {"1.1": m0101a, **{d.n: d.m for d in TOP}}
+    ish += [("formulalar", lambda s: mundarija.formulalar(s, modullar)), ("glossariy", lambda s: mundarija.lugat(s, modullar))]
     for nom, f in ish:
         s = Sahifa(nom)
         s.yoz(f(s))
-        ovoz[nom], soni[nom] = s.ovoz, len(s.dic)
+        soni[nom] = len(s.dic)
+        if s.ovoz or nom.startswith("model"):
+            ovoz[nom] = s.ovoz
     js = js_ovoz(["model-1-1", *(f"model-{d.k}" for d in TOP)])
     MA = {"1-1": m0101b.malumot(m0101b.masala_royxat(Sahifa("x")) + m0101b.mashq_topshiriq(Sahifa("y"))), **{d.k: andoza.malumot(d.mass(Sahifa("x")) + d.tops(Sahifa("y"))) for d in TOP}}
     for k, M in MA.items():
@@ -73,6 +77,6 @@ if __name__ == "__main__":
             ovoz[f"model-{k}"]["v" + fnv(q[0])] = T(*q)
     ovoz["yechim"], soni["yechim"] = {"v" + fnv(q[0]): T(*q) for q in js["msg"]}, 0
     yoz("gen/ovoz.json", json.dumps(ovoz, ensure_ascii=False, indent=0) + "\n")
-    print({k: (soni[k], len(ovoz[k])) for k in ovoz})
+    print({k: (soni[k], len(ovoz.get(k, ()))) for k in soni})
     for a, b in NIZO:
         print("NIZO", a[0][:60], "|", a[1][:60], "≠", b[1][:60], "|", a[2][:60], "≠", b[2][:60])

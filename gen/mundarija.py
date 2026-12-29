@@ -74,11 +74,9 @@ def index(s, eski=True):
     H1 = ("Astronomiya 11", "Астрономия 11", "Astronomy 11")
     lead = ("Uch tilli interaktiv darslik: haqiqiy suratlar, ovozli 3D modellar, kuzatuv va tekshiriladigan masalalar.", "Интерактивный учебник на трёх языках: реальные фотографии, озвученные 3D-модели, наблюдения и задачи с проверкой.", "An interactive textbook in three languages: real photographs, narrated 3D models, observing tasks and problems that are checked for you.")
     eyebrow = ("11-sinf · umumiy va maxsus yo‘nalish", "11 класс · общее и специальное направление", "Grade 11 · general and specialised course")
-    body = (f'<section class="page-hero"><div class="container"><div class="hero-tools"><button class="voice-btn" type="button" data-f7-listen="" {s.a(aria_label=TINGLA)}>{SPK}<span>Tinglash</span></button></div><div class="eyebrow"{s.i(eyebrow)}>{eyebrow[0]}</div>{s.e("h1", H1)}{s.e("p", lead, "class=\"lead\"")}<div class="chips">'
+    body = (f'<section class="page-hero"><div class="container"><div class="hero-tools"><button class="voice-btn" type="button" data-f7-listen="">{SPK}<span>Tinglash</span></button></div><div class="eyebrow"{s.i(eyebrow)}>{eyebrow[0]}</div>{s.e("h1", H1)}{s.e("p", lead, "class=\"lead\"")}<div class="chips">'
             + "".join(f'<span class="chip {c}"{s.i(t)}>{t[0]}</span>' for t, c in ((("9 bob · 50 mavzu", "9 глав · 50 тем", "9 chapters · 50 topics"), "c"), (("39 umumiy · 11 maxsus", "39 общих · 11 специальных", "39 general · 11 specialised"), "g"), ((f"Yaratilgan: {len(TAYYOR)} mavzu", f"Создано тем: {len(TAYYOR)}", f"Topics made: {len(TAYYOR)}"), "a"))) + "</div></div></section>")
     body += '<div class="container" style="padding:1.5rem 0 3rem"><section class="doc-sec" id="mavzular">' + f'<h2{s.i(MAVZULAR)}{s.v(MAVZULAR)}>{MAVZULAR[0]}</h2>'
-    n = len(TAYYOR)
-    body += s.callout("info", ("Hozirgi holat", "Текущее состояние", "Current state"), (f"{n} mavzuning hammasi uch tilda yaratilgan va texnik sinovdan o‘tgan. 1.1-mavzu namunasini administrator tasdiqlagan, qolgan {n - 1} mavzu administrator ko‘rigini kutmoqda.", f"Все темы ({n}) созданы на трёх языках и прошли техническую проверку. Образец темы 1.1 утверждён администратором, остальные {n - 1} ожидают его просмотра.", f"All {n} topics have been made in three languages and have passed technical checks. The administrator has approved the sample, topic 1.1; the other {n - 1} are waiting for review."))
     for b in range(1, 10):
         nom = (f"{b}-bob, {CHORAK[b]} chorak", f"Глава {b}, {CHORAK[b]} четверть", f"Chapter {b}, Quarter {CHORAK[b]}") if b < 9 else ("9-bob. Maxsus yo‘nalish", "Глава 9. Специальное направление", "Chapter 9. Specialised course")
         body += f'<div class="card bobk{" maxsus" if b == 9 else ""}" id="bob{b}">{s.h3(nom)}'
@@ -108,5 +106,31 @@ def index(s, eski=True):
         ("Har bir haqiqiy suratning ostida muallifi, yili, manbasi va litsenziyasi yozilgan. 3D modellar va chizmalar sxema deb belgilangan.", "Под каждой реальной фотографией указаны автор, год, источник и лицензия. 3D-модели и рисунки помечены как схемы.", "Each real photograph has its author, year, source and licence below it. 3D models and drawings are marked as diagrams."),
         ("Matn uch tilda sun’iy nutq bilan oldindan yozib qo‘yilgan audio fayllardan o‘qiladi. Brauzer ovozi ishlatilmaydi.", "Текст на трёх языках звучит из заранее записанных аудиофайлов с синтезированной речью. Голос браузера не используется.", "The text is read in three languages from audio files recorded in advance with synthetic speech. The browser’s own voice is not used."),
         ("3D modeldagi Yer yuzasi xaritasi NASA Goddard kosmik markazining «Blue Marble» tasviridan olingan.", "Карта поверхности Земли в 3D-модели взята из изображения «Blue Marble» Центра космических полётов Годдарда NASA.", "The map of Earth’s surface in the 3D model comes from the “Blue Marble” image by NASA Goddard Space Flight Center."),
-        ("Javoblaringiz va kuzatuvlaringiz faqat shu qurilmada saqlanadi.", "Ваши ответы и наблюдения хранятся только на этом устройстве.", "Your answers and observations are stored only on this device.")]) + "</section></div>"
+        ("Javoblaringiz va kuzatuvlaringiz faqat shu qurilmada saqlanadi.", "Ваши ответы и наблюдения хранятся только на этом устройстве.", "Your answers and observations are stored only on this device.")]) + "</section>"
+    body += (f'<section class="doc-sec" id="muallif" style="margin-top:1.2rem"><h2{s.i(MUALLIF)}>{MUALLIF[0]}</h2><div class="author"><img src="img/muallif.webp" width="96" height="96" loading="lazy" {s.a(alt=("Muallif surati", "Фото автора", "Photo of the author"))}><div><b translate="no">Meliqo‘ziyev D.J.</b>'
+             + s.e("p", ("Elektron darslik muallifi va tuzuvchisi.", "Автор и составитель электронного учебника.", "Author and editor of this electronic textbook."), 'class="muted"', v=False) + "</div></div></section></div>")
     return s.html(H1, lead, body, SKRIPT)
+
+
+def royxat(s, h1, lead, modullar, ich):
+    """Formulalar va lug‘at: hamma mavzudagi tayyor ro‘yxatlar boblar bo‘yicha bir sahifada. Ovozi yozilmagan, shuning uchun data-v yo‘q."""
+    boblar = {}
+    for r, _, _, t in MAVZU:
+        k, tt = r.replace(".", "-"), tuple(f"{r}. {x}" for x in t)
+        boblar.setdefault(r.split(".")[0], []).append(f'<h3 id="m{k}"><a href="mavzu-{k}.html"{s.i(tt)}>{tt[0]}</a></h3>{ich(modullar[r])}')
+    body = (f'<section class="page-hero"><div class="container"><nav class="crumbs" {s.a(aria_label=YOL)}><a href="index.html"{s.i(BOSH)}>{BOSH[0]}</a> / <span{s.i(h1)}>{h1[0]}</span></nav>'
+            + s.e("h1", h1, v=False) + s.e("p", lead, 'class="lead"', v=False) + "</div></section>")
+    nom = lambda b: (f"{b}-bob", f"Глава {b}", f"Chapter {b}")
+    toc = "".join(f'<li><a href="#bob{b}"{s.i(nom(b))}>{nom(b)[0]}</a></li>' for b in boblar)
+    body += (f'<div class="container doc-layout"><aside class="toc" {s.a(aria_label=SAHM)}><h2{s.i(MUND)}>{MUND[0]}</h2><ol>{toc}</ol></aside><div class="doc">'
+             + "".join(f'<section class="doc-sec" id="bob{b}"><h2{s.i(nom(b))}>{nom(b)[0]}</h2>{"".join(x)}</section>' for b, x in boblar.items()) + "</div></div>")
+    return s.html(h1, lead, body, SKRIPT)
+
+
+def formulalar(s, modullar):
+    ich = lambda m: "".join(f'<div class="formula"{s.i(f)}>{f[0]}</div>' + s.e("p", soz, 'class="muted"', v=False) for tex, soz in m.FORMULA for f in [T(rf"\({tex}\)" if isinstance(tex, str) else tuple(rf"\({x}\)" for x in tex))])
+    return royxat(s, FORMULALAR, ("Hamma mavzudagi asosiy formulalar va ularning so‘z bilan o‘qilishi. Mavzu nomini bossangiz, uning sahifasi ochiladi.", "Основные формулы всех тем и их чтение словами. Нажмите на название темы, чтобы открыть её страницу.", "The main formulas of every topic, with each one in words. Select a topic title to open its page."), modullar, ich)
+
+
+def lugat(s, modullar):
+    return royxat(s, LUGAT, ("Hamma mavzudagi tayanch tushunchalar va ularning ta’rifi. Mavzu nomini bossangiz, uning sahifasi ochiladi.", "Ключевые понятия всех тем и их определения. Нажмите на название темы, чтобы открыть её страницу.", "The key ideas of every topic and what they mean. Select a topic title to open its page."), modullar, lambda m: "<ul>" + "".join(s.e("li", t, v=False) for t in m.TUSHUNCHA) + "</ul>")

@@ -56,14 +56,9 @@ F_SAMRAT = foto("samrat-yantra", 725, 1000, "Nadya Peek", "2010", "Samrat_Yantra
 
 
 def eski(km, nom, muallif, yil, lic, alt, izoh, tur=None):
-    """avvalgi nashrdagi surat (../img/foto/KM.webp): manba va o‘lcham gen/foto.json dan, nusxasi yangi/img/foto ga olinadi"""
-    import json, os, shutil
-    from urllib.parse import unquote
-    asos = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-    p = json.load(open(os.path.join(asos, "..", "gen", "foto.json"), encoding="utf-8"))[str(km)]
-    yol = os.path.join(asos, "img", "foto", nom + ".webp")
-    if not os.path.exists(yol):
-        shutil.copyfile(os.path.join(asos, "..", "img", "foto", f"{km:02d}.webp"), yol)
+    """avvalgi nashrdagi surat: manba va o‘lcham gen/foto.json dan (KM — eski mavzu raqami), fayli img/foto da"""
+    import json, os
+    p = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "foto.json"), encoding="utf-8"))[str(km)]
     return foto(nom, p["w"], p["h"], muallif, yil, "", lic, alt, izoh, url=p["page"], tur=tur)
 
 
