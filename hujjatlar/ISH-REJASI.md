@@ -34,4 +34,4 @@ Har mavzuning uch tilli matni `gen/mBBMM.py` da (umumiy qismlar `gen/andoza.py`,
 
 ## Oldindan ma’lum masalalar
 - **Hajm.** 50 mavzuning ovozi 1405 MB (24 kbit/s), GitHub Pages’ning 1 GB chegarasidan katta. Qaror kerak: ovozni alohida joyda saqlash yoki hajmni kamaytirish.
-- **Eski sayt.** Avvalgi 40 mavzu, suratlar va modellar o‘z joyida turibdi. Yangi nashr `yangi/` papkasida quriladi va tasdiqdan keyingina asosiy sahifaga ulanadi.
+- **Eski sayt.** Yangi nashr 2026-12-29 da eski 40 mavzuli saytning o‘rnini egalladi. Eski nashr git tarixida (`0b2db8c`).

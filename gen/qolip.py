@@ -3,7 +3,7 @@ Qoida: har bir ko‘rinadigan matn uch tilli kortej bilan beriladi. Tarjimasi yo
 import html, json, os, re
 from alifbo import html_to_new, to_new
 
-V = "4"  # css/js/audio o‘zgarganda oshiriladi
+V = "5"  # css/js/audio o‘zgarganda oshiriladi
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ("uz", "ru", "en")
 
@@ -106,7 +106,7 @@ class Sahifa:
 
     def jadval(s, bosh, qator, nom=None, attr="", th=False):
         """jadval: har qator bitta ovoz bo‘lagi. th — birinchi ustun qator sarlavhasi"""
-        o = '<div class="tw"><table class="t">'
+        o = '<div class="tw" tabindex="0"><table class="t">'
         if bosh:
             o += f"<thead><tr{s.v(*bosh)}>" + "".join(f'<th scope="col"{s.i(b)}>{T(b)[0]}</th>' for b in bosh) + "</tr></thead>"
         o += "<tbody>"
@@ -213,7 +213,7 @@ class Sahifa:
 </head>
 <body>
 {s.e("a", OTISH, 'class="skip-link" href="#main"', v=False)}
-<header class="site-header"><div class="container navbar"><a class="brand" href="index.html"><span class="brand-mark">{LOGO}</span><span class="brand-txt"><b{s.i(BREND)}>{BREND[0]}</b><small{s.i(SHIOR)}>{SHIOR[0]}</small></span></a><div class="hdr-tools notranslate" translate="no"><div class="lang-switch" role="group" aria-label="Til / Язык / Language"><button type="button" data-lang="uz">UZ</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button></div><span class="hdr-sep" aria-hidden="true"></span><button class="icon-btn theme-btn" type="button" {s.a(aria_label=KUNTUN, title=KUNTUN)}>{OYQ}</button></div><button class="menu-toggle" type="button" aria-expanded="false" {s.a(aria_label=MENYU)}>☰</button></div><div class="nav-row"><div class="container"><nav class="nav-links" {s.a(aria_label=NAV)}>{s.e("a", MAVZULAR, 'href="index.html#mavzular"', v=False)}{s.e("a", HAQIDA, 'href="index.html#haqida"', v=False)}</nav></div></div></header>
+<header class="site-header"><div class="container navbar"><a class="brand" href="index.html"><span class="brand-mark">{LOGO}</span><span class="brand-txt"><b{s.i(BREND)}>{BREND[0]}</b><small{s.i(SHIOR)}>{SHIOR[0]}</small></span></a><div class="hdr-tools notranslate" translate="no"><div class="lang-switch" role="group" aria-label="Til / Язык / Language"><button type="button" data-lang="uz">UZ</button><button type="button" data-lang="ru">RU</button><button type="button" data-lang="en">EN</button></div><span class="hdr-sep" aria-hidden="true"></span><button class="icon-btn theme-btn" type="button" {s.a(aria_label=KUNTUN, title=KUNTUN)}>{OYQ}</button></div><button class="menu-toggle" type="button" aria-expanded="false" {s.a(aria_label=MENYU)}>☰</button></div><div class="nav-row"><div class="container"><nav class="nav-links" {s.a(aria_label=NAV)}>{s.e("a", MAVZULAR, 'href="index.html#mavzular"', v=False)}{s.e("a", FORMULALAR, 'href="formulalar.html"', v=False)}{s.e("a", LUGAT, 'href="glossariy.html"', v=False)}{s.e("a", HAQIDA, 'href="index.html#haqida"', v=False)}</nav></div></div></header>
 <main id="main">{body}</main><footer class="footer"><div class="container"><span{s.i(FUT)}>{FUT[0]}</span> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener" target="_blank">CC BY-NC-SA 4.0</a></div></footer>
 {skript}</body></html>
 '''
@@ -233,7 +233,7 @@ class Sahifa:
 
 def hero(s, crumbs, eyebrow, h1, lead, chips):
     c = f'<a href="index.html"{s.i(BOSH)}>{BOSH[0]}</a>' + "".join(" / " + (f'<a href="{u}"{s.i(t)}>{T(t)[0]}</a>' if u else f"<span{s.i(t)}>{T(t)[0]}</span>") for t, u in crumbs)
-    return (f'<section class="page-hero"><div class="container"><div class="hero-tools"><button class="voice-btn" type="button" data-f7-listen="" {s.a(aria_label=TINGLA)}>{SPK}<span>Tinglash</span></button></div><nav class="crumbs" {s.a(aria_label=YOL)}>{c}</nav>'
+    return (f'<section class="page-hero"><div class="container"><div class="hero-tools"><button class="voice-btn" type="button" data-f7-listen="">{SPK}<span>Tinglash</span></button></div><nav class="crumbs" {s.a(aria_label=YOL)}>{c}</nav>'
             f'<div class="eyebrow" style="margin-top:1rem"{s.i(eyebrow)}>{T(eyebrow)[0]}</div>{s.e("h1", h1)}{s.e("p", lead, "class=\"lead\"")}<div class="chips">' + "".join(f'<span class="chip {c}"{s.i(t)}>{T(t)[0]}</span>' for t, c in chips) + "</div></div></section>")
 
 
@@ -270,6 +270,9 @@ KUNTUN = ("Kun va tun rejimini almashtirish", "Переключить дневн
 MENYU = ("Menyuni ochish", "Открыть меню", "Open the menu")
 NAV = ("Asosiy navigatsiya", "Основная навигация", "Main navigation")
 MAVZULAR = ("Mavzular", "Темы", "Topics")
+FORMULALAR = ("Formulalar", "Формулы", "Formulas")
+LUGAT = ("Lug‘at", "Словарь", "Glossary")
+MUALLIF = ("Muallif", "Автор", "Author")
 HAQIDA = ("Darslik haqida", "Об учебнике", "About the textbook")
 FUT = ("Astronomiya 11, interaktiv elektron darslik (ishchi nashr) · © 2026 · Muallif: Meliqo‘ziyev D.J. · Litsenziya:", "Астрономия 11, интерактивный электронный учебник (рабочее издание) · © 2026 · Автор: Меликузиев Д. Ж. · Лицензия:", "Astronomy 11, an interactive electronic textbook (working edition) · © 2026 · Author: Meliqo‘ziyev D.J. · Licence:")
 BOSH = ("Bosh sahifa", "Главная", "Home")
@@ -278,7 +281,6 @@ UCH = ("Mavzu sahifalari", "Страницы темы", "Pages of this topic")
 SAHM = ("Sahifa mundarijasi", "Содержание страницы", "Contents of the page")
 SAHLAR = ("Sahifalar", "Страницы", "Pages")
 MUND = ("Mundarija", "Содержание", "Contents")
-TINGLA = ("Mavzuni ovozli tinglash", "Прослушать тему", "Listen to the topic")
 OYNA = ("To‘liq oynada ochish ↗", "Открыть в отдельном окне ↗", "Open in a full window ↗")
 QADAM = [("1. Qiziqtir", "1. Вопрос", "1. Wonder"), ("2. Taxmin qil", "2. Предположи", "2. Predict"), ("3. Bajar", "3. Выполни", "3. Do"), ("4. Kuzat", "4. Наблюдай", "4. Observe"), ("5. Tushuntir", "5. Объясни", "5. Explain"), ("6. Xatoni tekshir", "6. Проверь ошибку", "6. Check a mistake"), ("7. Yangi vaziyatda qo‘lla", "7. Примени в новой ситуации", "7. Apply it elsewhere")]
 QADAMLAR = ("O‘rganish qadamlari", "Шаги изучения", "Learning steps")

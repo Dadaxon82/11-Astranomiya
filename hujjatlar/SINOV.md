@@ -28,6 +28,16 @@ Faqat bajarilgan sinovlar yozilgan. Qamrov: 1.1–9.11, 150 sahifa, uch til, ya�
 | 3D namoyish | 50 modelning har qadami brauzerda ovozsiz, tezlashtirib oxirigacha yurgizildi | 393 qadam, hammasi yakunlandi, xato yo‘q |
 | Mustaqil tajriba | har mavzu yaratilganda boshidan oxirigacha: faraz, o‘lchovlar, xato qatorni topish, xulosa | hammasi yakunlandi |
 
+## Qayta tekshiruv (2026-12-29, saytga joylangandan keyin)
+| Nima topildi | Holati |
+|---|---|
+| Ovoz papkalari `audio/` ichida emas, asosiy papkada edi: bosh sahifa va masala yechimi izohlaridan boshqa hech bir sahifada ovoz chiqmasdi | tuzatildi |
+| `gen/build.py` yo‘q faylga (`foto.json`) murojaat qilib to‘xtardi | tuzatildi |
+| Formulalar, lug‘at, muallif bo‘limi, 404 sahifasi va LICENSE yangi nashrga o‘tmagan edi | qo‘shildi |
+| Til tugmasi kontrasti, tinglash tugmasi nomi, jadvalni klaviatura bilan surish (WCAG 2.2 AA) | tuzatildi |
+
+Tuzatishdan keyin: 203 sahifa va 404 sahifasi Chrome’da RU 390 px (qorong‘i) va EN 320 px (yorug‘) da ochildi: konsol xatosi, yon tomonga chiqish, tarjimasiz matn va axe xatosi yo‘q. 50 mavzuning hammasida 3D ovozli namoyish bosildi, ovoz va subtitr boshlandi. Tinglash tugmasi 5 sahifada uch tilda sinaldi. 1.1–9.11 test savollarining javobi va izohi qayta o‘qildi, xato javob topilmadi.
+
 ## Tekshirilmagan
 - Haqiqiy telefon va planshet (telefon o‘lchami kompyuterdagi brauzerda sinaldi), Safari va Firefox.
 - Sinfda sinab ko‘rish; ruscha va inglizcha matnni til mutaxassisi o‘qib chiqishi.

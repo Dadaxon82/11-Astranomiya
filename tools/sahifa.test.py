@@ -5,7 +5,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(R)
 xato, soni = [], {}
 bad = lambda *a: xato.append(" ".join(map(str, a)))
-P = {f: open(f, encoding="utf-8").read() for f in sorted(glob.glob("*.html"))}
+P = {f: open(f, encoding="utf-8").read() for f in sorted(set(glob.glob("*.html")) - {"404.html"})}
 ids = {f: re.findall(r'\sid="([^"]+)"', h) for f, h in P.items()}
 sahna = {f: set(re.findall(r"key: '(\w+)'", open(f"js/{f[:-5]}.js", encoding="utf-8").read())) for f in P if f.startswith("model-")}
 n = 0
